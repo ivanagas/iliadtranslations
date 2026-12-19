@@ -10,8 +10,8 @@
   },
   "dependencies": {
     "@posthog/react": "^1.11.3",
-    "next": "^16.5.1",
-    "posthog-js": "^1.458.0",
+    "next": "^16.5.2",
+    "posthog-js": "^1.462.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -24,9 +24,9 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
     "autoprefixer": "^10.7.1",
-    "eslint": "^10.16.0",
-    "eslint-config-next": "^16.5.1",
-    "postcss": "^8.5.34",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.2",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.3"
   }
 }
