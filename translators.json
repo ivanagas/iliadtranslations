@@ -415,7 +415,7 @@
       "Book 5 - Athena encourages Diomedes": "Son of Tydeus, Diomedes, most beloved by my soul. Nor dread, in ought, this furious Mars\u2014nor any of the gods in arms;\u2014such to thee is the aid, which I bring. Hasten then, ascend thy car. Drive thy fleet steeds on the god. Push, hand to hand, to him the spear: Nor dread, in ought, impetuous Mars: That furious power,\u2014that public ill,\u2014the most inconstant of gods. To me, of late, he pledged his faith: His promise to Juno he gave; that he would urge the battle on Troy: And aid the sons of Argos in arms: But now, with the Trojans he herds,\u2014forgetful of his promise and faith.",
       "Book 6 - Leaves": "As the frail successions of leaves,\u2014such is the race of men:\u2014Some the wind strews on earth, as they fade: Some spring, o\u2019er the lofty woods, and shew their green heads, in the vernal year. Such the generations of men!\u2014This rises and that declines.",
       "Book 9 - Glory or long life": "That here if I remain at Troy,\u2014waking battle around her walls: My return shall be lost to my land,\u2014but that my fame shall for ever live. But should I, in my ships return,\u2014to the loved shore of my native land: That renown shall be lost to my name: But far shall my life extend in years:\u2014That late the cloud of death shall descend,\u2014to hide me from the world.",
-      "Book 21 - Moaning about death": "Die Thou also, my friend! Why lamentest thou thus in vain! Fallen is the mighty Patroclus: A greater far than thee lies slain. Me survey. Roll o\u2019er me thine eyes: Yet great as I am,\u2014though mighty in battle and graceful in form: Though sprung from a hero divine: Though of an awful goddess born: Yet near me is destructive death."
+      "Book 21 - Moaning about death": "Die Thou also, my friend! Why lamentest thou thus in vain! Fallen is the mighty Patroclus: A greater far than thee lies slain. Me survey. Roll o\u2019er me thine eyes: Yet great as I am,\u2014though mighty in battle and graceful in form: Though sprung from a hero divine: Though of an awful goddess born: Yet near me is destructive death. Fate closes her cloud o\u2019er my head."
     }
   },
   "simcox": {
@@ -454,7 +454,7 @@
     "quotes": {
       "Book 1 - Intro": "Sing, celestial Muse! the destroying wrath of Achilles,\nPeleus\u2019 son: which myriad mischiefs heaped on the Grecians,\nMany a valiant hero\u2019s soul dismissing to Hades;\nFlinging their corses abroad for a prey to dogs and to vultures,\nAnd to each bird of the air. Thus Jove\u2019s high will was accomplished.\nEv\u2019n from that fateful hour when, opposed in angry contention,\nStood forth Atreides, King of men, and godlike Achilles.",
       "Book 5 - Athena encourages Diomedes": "First in my dear regard and protection, brave Diomedes!\nDread not this Ares, dire as he is, Fear none of th\u2019 immortals,\nHere while Pallas beside thee stands to strengthen and aid thee.\nUrge thou at once upon Ares thy prancing steeds, and attack him,\nClosing upon him, hand to hand. Respect not his Godhead,\nHim\u2014the outrageous,\u2014faithless ally\u2014promoter of mischief.\nDid he not promise myself and Hera to fight in our quarrel,\nAid to bring to our Argive friends, and war to the Trojans?\nNow to the winds such oaths he casts, and combats against us.",
-      "Book 6 - Leaves": "Man\u2019s generations flourish and fall, like the leaves of the forest.\nLeaves on the earth by winds are strewn, yet others succeed them,\nEver renewed with returning spring. So fares it with mortals:\nOne generation decays and its place is filled by another.",
+      "Book 6 - Leaves": "Man\u2019s generations flourish and fall, like the leaves of the forest.\nLeaves on the earth by winds are strown, yet others succeed them,\nEver renewed with returning spring. So fares it with mortals:\nOne generation decays and its place is filled by another.",
       "Book 9 - Glory or long life": "Here if, remaining, I wage persisting war against Ilion,\nLost is the hope of return, but immortal glory awaits me.\nBut if I quit these wars and back return to my country,\nGlory and fame I resign; and, instead, my days shall be lengthened\nOnward, far into time, and death be slow in approaching.",
       "Book 21 - Moaning about death": "Thou too, my friend, must die! What need these tears, this unmanly\nGrief? Patroclus died, far braver and better than thou art.\nLook on myself! how great, how strong, how exulting in beauty!\nSprung from a royal sire and brave\u2014my mother a Goddess!\nI too, alike with thyself, stern fate and death must encounter"
     }
@@ -535,7 +535,7 @@
     "meter": "Rhymed couplets",
     "description": "",
     "quotes": {
-      "Book 1 - Intro": "The baneful wrath, O goddess, sing, of Peleus\u2019 son, the source\nOf sorrows dire, and countless woes to all the Grecian force;\nThat wrath which many a stout heroic soul from joyful day\nTo gloomy Hades hurled, and left their mangled limbs a prey\nTo dogs and vultures; thus the will of mightiest Jove was done;\nSince first contention keen arose, and sundering strife begun\nBetween Atrides, king of men, and Peleus\u2019 godlike son.",
+      "Book 1 - Intro": "The baneful wrath, O goddess, sing, of Peleus\u2019 son, the source\nOf sorrows dire, and countless woes to all the Grecian force;\nThat wrath which many a stout heroic soul from joyful day\nTo gloomy Hades hurled, and left their mangled limbs a prey\nTo dogs and vultures: thus the will of mightiest Jove was done;\nSince first contention keen arose, and sundering strife begun\nBetween Atrides, king of men, and Peleus\u2019 godlike son.",
       "Book 5 - Athena encourages Diomedes": "O son of Tydeus, dear to me above the common clan\nOf mortals, cast all fear aside for Mars, or any power\nThat rules the battle; I with thee stand in the deadly stour.\nAgainst the war god first direct thy hoofed coursers; fight\nHim hand to hand, and cool withstand his deadly-drifting might;\nMadman, who in mere harm delights, blind strife and random blows:\nFor me to-day he stoutly fights, to-morrow for my foes!\nHere and I both heard him swear the Greeks should capture Troy;\nBut now his words are wind; he sides with Priam\u2019s perjured boy.",
       "Book 6 - Leaves": "The race of men is like the race of leaves upon the tree:\nOne crop the blast hath rudely cast upon the frosted lea,\nAnother clothes with green the wood, when the soft spring breezes blow;\nEven thus the race of mortal men bloometh, and fadeth so.",
       "Book 9 - Glory or long life": "Here if on Ilium\u2019s plain I choose to fight the battle gory,\nMy dear loved fatherland I lose, but gain immortal glory;\nBut if I backward plough the brine to Phthia, whence I came,\nA long and happy life is mine, but with a soundless name.",
@@ -637,10 +637,31 @@
     "description": "",
     "quotes": {
       "Book 1 - Intro": "Sing thou the Wrath, O Muse! the baleful wrath\nOf Peleus\u2019 son, Achilles; wrath which heaped\nUnnumbered woes upon Achaea\u2019s band.\nAnd hurled to Hades countless mighty souls\nOf heroes, and their bodies gave for spoil\nTo dogs and birds of prey, that the design\nOf Zeus might be fulfilled thus. These things all\nFound origin that day when parted first\nIn jealous bick\u2019ring Agamemnon, lord\nOf warriors, and Achilles the divine.",
-      "Book 5 - Athena encourages Diomedes": "Haste now, guide\n\u2019Gainst Ares first thy solid-footed steeds;\nSmite him in close encounter. Tremble not\nBefore this furious Ares, with his rage\nInsensate\u2014this born scourge of humankind,\nWho ever changeth sides. For \u2019twas but late\nHe promised me and Hera, with fair words,\nTo battle \u2019gainst the men of Troy, and lend\nAid to the Argives; yet he now consorts\u2014\nHis former friends forgot\u2014with Ilium\u2019s host.",
+      "Book 5 - Athena encourages Diomedes": "O son of Tydeus, to this heart endeared,\nFear not thou Ares, neither be afraid\nOf any other of th\u2019 undying band;\nSuch aid will I afford thee. Haste now, guide\n\u2019Gainst Ares first thy solid-footed steeds;\nSmite him in close encounter. Tremble not\nBefore this furious Ares, with his rage\nInsensate\u2014this born scourge of humankind,\nThat ever changeth sides. For \u2019twas but late\nHe promised me and Hera, with fair words,\nTo battle \u2019gainst the men of Troy, and lend\nAid to the Argives; yet he now consorts\u2014\nHis former friends forgot\u2014with Ilium\u2019s host.",
       "Book 6 - Leaves": "Like generations of the leaves\nOur mortal lineage is; one summer\u2019s birth\nIs wind-strown o\u2019er the ground; yet others bud\nWithin the bloomy woodland when appears\nOnce more the spring-tide. So among mankind\nOne generation springs, one fades away.",
       "Book 9 - Glory or long life": "If I abide here and maintain the strife\nRound Ilium\u2019s city, my return is lost,\nBut deathless fame my portion. If instead\nI seek mine own dear country, my fair fame\nShall die, but I shall gain great length of days,\nNor shall be soon o\u2019ertaken by mine end.",
       "Book 21 - Moaning about death": "So, friend, perish thou\nWith th\u2019 others; why dost thou make moan? for slain\nIs he, Patroclus, likewise, who surpassed\nThee far. Dost not behold how tall and fair\nAm I too? Nobly am I sired, and sprung\nFrom womb divine\u2014yet death and mighty fate\nAre close upon me likewise."
     }
+  },
+  "heumann": {
+    "translator": "Michael Heumann",
+    "year": 2021,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "links": {
+      "online": "https://pressbooks.pub/iliad/",
+      "license (CC BY-NC-SA 4.0)": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "description": "",
+    "quotes": {
+      "Book 1 - Intro": "Goddess, sing the rage of Achilles, son of Peleus,\nwhich brought countless woes to the Achaeans\nand sent the souls of many brave heroes to Hades,\ntheir bodies made into a feast for dogs and crows\nall to carry out the unfathomable will of Zeus.\nBegin from the time when they first quarreled:\nthe warrior king, son of Atreus, and godlike Achilles.",
+      "Book 5 - Athena encourages Diomedes": "Diomedes, son of Tydeus, dear to my heart,\nyou do not need to fear Ares or any other\nimmortal, for I am here to defend you.\nSo drive your single-hoofed horse at furious\nAres, strike him in close combat, and do\nnot fear that baneful, two-faced liar who\nrecently promised Hera and me that he\nwould fight the Trojans and aid the Argives.\nNow he cares nothing for us and aids Troy.",
+      "Book 6 - Leaves": "The generations of men are like those of leaves.\nJust as the wind blows leaves to the ground\nbut the rich forest flourishes anew every spring,\nso one generation of men rises as another\ndies.",
+      "Book 9 - Glory or long life": "My mother, silver-footed goddess Thetis,\ntells me I am fated to die in one of two ways.\nIf I remain to fight around the city of Troy,\nI will not return home but will gain eternal glory;\nbut if I return home to my dear father\u2019s land,\nI will lose eternal fame but will win a long life,\nand death\u2019s end will not come quickly for me.",
+      "Book 21 - Moaning about death": "So you, too, will\ndie, my friend. Why bother crying? Patroclus\ndied, and he was greater than you. Do you not\nsee the kind of man I am, how fair and strong?\nMy father is noble and my mother a goddess,\nyet relentless death looms over me as well."
+    },
+    "meter": "Loose or free verse"
   }
 }
