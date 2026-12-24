@@ -6,6 +6,8 @@
       "free",
       "verse"
     ],
+    "meter": "Loose or free verse",
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Homer/dp/0140275363/",
       "online": "https://home.ubalt.edu/ntygfit/ai_01_pursuing_fame/ai_01_tell/iliad00.htm"
@@ -26,6 +28,8 @@
       "free",
       "verse"
     ],
+    "meter": "Hexameter",
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Homer-Richmond-Lattimore/dp/0226470490",
       "online": "https://homer.library.northwestern.edu/html/application.html"
@@ -45,6 +49,8 @@
     "tags": [
       "verse"
     ],
+    "meter": "Loose or free verse",
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Hackett-Classics-Homer/dp/0872203522",
       "review": "https://archive.nytimes.com/www.nytimes.com/books/97/07/20/reviews/970720.20mendelt.html"
@@ -65,6 +71,7 @@
       "free",
       "prose"
     ],
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Homer-Samuel-Butler-Translator/dp/1587260948",
       "online": "http://classics.mit.edu/Homer/iliad.html"
@@ -85,6 +92,8 @@
       "free",
       "verse"
     ],
+    "meter": "Rhymed couplets",
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Chapmans-Homer-Iliad/dp/0691002363",
       "online": "https://www.gutenberg.org/ebooks/51355",
@@ -106,6 +115,8 @@
       "free",
       "verse"
     ],
+    "meter": "Rhymed couplets",
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Verse-Translation-Alexander-Illustrated/dp/1480048348",
       "online": "https://www.gutenberg.org/files/6130/6130-h/6130-h.htm"
@@ -126,6 +137,7 @@
       "free",
       "prose"
     ],
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Homer/dp/0140447946",
       "online": "https://ia801501.us.archive.org/14/items/in.ernet.dli.2015.123454/2015.123454.The-Iliad.pdf"
@@ -145,6 +157,8 @@
     "tags": [
       "verse"
     ],
+    "meter": "Loose or free verse",
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Stephen-Mitchell-Translation/dp/1439163383"
     },
@@ -163,6 +177,8 @@
     "tags": [
       "verse"
     ],
+    "meter": "Blank verse",
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Fitzgerald-Translation-Homer/dp/0374529051"
     },
@@ -181,6 +197,7 @@
     "tags": [
       "verse"
     ],
+    "meter": "Loose or free verse",
     "links": {
       "amazon": "https://www.amazon.com/Iliad-New-Translation-Caroline-Alexander/dp/0062046284"
     },
@@ -200,6 +217,7 @@
       "prose",
       "free"
     ],
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Homer/dp/1521566798",
       "online": "https://en.wikisource.org/wiki/The_Iliad_(Murray)"
@@ -219,6 +237,8 @@
     "tags": [
       "verse"
     ],
+    "meter": "Hexameter",
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-New-Translation-Peter-Green/dp/0520281411"
     },
@@ -237,6 +257,8 @@
     "tags": [
       "verse"
     ],
+    "meter": "Loose or free verse",
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Homer/dp/0199645213"
     },
@@ -256,6 +278,8 @@
       "free",
       "verse"
     ],
+    "meter": "Loose or free verse",
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Homer/dp/0977626903",
       "online": "http://johnstoniatexts.x10host.com/homer/iliad_title.html"
@@ -275,6 +299,8 @@
     "tags": [
       "verse"
     ],
+    "meter": "Blank verse",
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Homer/dp/1324001801"
     },
@@ -293,6 +319,8 @@
     "tags": [
       "verse"
     ],
+    "meter": "Hexameter",
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Rodney-Merrill/dp/0472033980"
     },
@@ -311,6 +339,7 @@
     "tags": [
       "verse"
     ],
+    "meter": "Blank verse",
     "links": {
       "amazon": "https://www.amazon.com/Homer-Iliad/dp/0064303985"
     },
@@ -329,6 +358,8 @@
     "tags": [
       "verse"
     ],
+    "meter": "Blank verse",
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Homer/dp/0806139749"
     },
@@ -347,6 +378,7 @@
     "tags": [
       "prose"
     ],
+    "odyssey": true,
     "links": {
       "amazon": "https://www.amazon.com/Iliad-Homer/dp/0451530691"
     },
