@@ -1,20 +1,21 @@
-# Regenerates the `description` field for every translator in translators.json.
+# Writes the `description` field for translators in translators.json.
+# By default only translators without a description are generated.
 # Output is written to translators.staging.json so you can diff before committing.
 #
-# Setup:
-#   source env/bin/activate
-#   pip install anthropic python-dotenv
-#   echo "ANTHROPIC_API_KEY=sk-ant-..." >> .env
+# Setup: see "Python environment" in README.md. Model settings: generation.py.
 #
 # Run:
-#   python generate_descriptions.py
+#   python generate_descriptions.py                # missing descriptions only
+#   python generate_descriptions.py --redo fagles  # rewrite specific ones
+#   python generate_descriptions.py --redo-all     # rewrite all of them
+#   Add --dry-run to list the work, or --limit 3 to try a few first.
 
-import json
+import argparse
 import os
-from dotenv import load_dotenv
-import anthropic
+import sys
 
-MODEL = "claude-opus-4-7"
+from generation import add_arguments, check_keys, load_json, run, save_json
+
 INPUT_FILE = "translators.json"
 PASSAGES_FILE = "passages.json"
 OUTPUT_FILE = "translators.staging.json"
@@ -44,6 +45,8 @@ Cover:
 You may include brief, relevant background about the translator (era, training, stated approach, reception) where you are confident. If you are not certain of a fact, omit it. Do not invent biographical or reception detail.
 
 Rules:
+- Quote the translations word for word.
+- Return only the paragraph, with no heading or preamble.
 - Ground stylistic claims in the passages shown.
 - One paragraph, around 120 words. Plain prose.
 - No hedging ("perhaps", "arguably"), no concluding summary sentence.
@@ -55,7 +58,7 @@ Voice rules. Avoid AI-generated patterns:
 - No analogies. No "like X", "as if", "functions as", "a lens for", "a bridge between", "the engine of".
 - No bloated verbs. Use "is" and "has", not "serves as", "stands as", "marks a", "boasts a", "represents a", "offers a".
 - Banned vocabulary: delve, realm, intricate, intricacies, crucial, pivotal, meticulous, vibrant, underscore, leverage, testament, highlight, emphasize, showcase, foster, holistic, accentuate, transformative, seamless, elevate, immersive, dynamic, captivate, interplay, robust, nuanced, resonant.
-- No em dashes. Use commas, periods, colons, or parentheses.
+- No em dashes in your own sentences. Use commas, periods, colons, or parentheses. Keep any that appear inside a quotation.
 - No dead transitions: furthermore, additionally, moreover, that said.
 - Vary sentence length. Mix short and long."""
 
@@ -75,51 +78,56 @@ def build_passages_block(translator_quotes, passages):
     return "\n\n---\n\n".join(blocks)
 
 
+def build_prompt(data, passages_block):
+    return PROMPT_TEMPLATE.format(
+        name=data["translator"],
+        year=data.get("year", "unknown"),
+        tags=", ".join(data.get("tags", [])) or "none",
+        passages_block=passages_block,
+    )
+
+
 def main():
-    load_dotenv()
-    client = anthropic.Anthropic(api_key=os.getenv("ANTHROPIC_API_KEY"))
+    parser = argparse.ArgumentParser()
+    add_arguments(parser)
+    args = parser.parse_args()
 
-    with open(INPUT_FILE) as f:
-        translators = json.load(f)
-    with open(PASSAGES_FILE) as f:
-        passages = json.load(f)
+    output = load_json(INPUT_FILE)
+    passages = load_json(PASSAGES_FILE)
+    check_keys(args.redo, output)
 
-    # Start from a fresh copy so partial runs are committable.
+    # Keep descriptions from an earlier run that haven't been moved over yet.
     if os.path.exists(OUTPUT_FILE):
-        with open(OUTPUT_FILE) as f:
-            output = json.load(f)
-    else:
-        output = json.loads(json.dumps(translators))
+        for key, data in load_json(OUTPUT_FILE).items():
+            if key in output and data.get("description"):
+                output[key]["description"] = data["description"]
 
-    limit = int(os.environ.get("LIMIT", 0)) or len(translators)
-
-    for i, (key, data) in enumerate(translators.items()):
-        if i >= limit:
-            break
-        print(f"Generating description for {key} ({i + 1}/{limit})...")
-
+    prompts = {}
+    for key, data in output.items():
+        if data.get("description") and not args.redo_all and key not in args.redo:
+            continue
         passages_block = build_passages_block(data.get("quotes", {}), passages)
-        prompt = PROMPT_TEMPLATE.format(
-            name=data["translator"],
-            year=data.get("year", "unknown"),
-            tags=", ".join(data.get("tags", [])) or "none",
-            passages_block=passages_block,
-        )
+        if not passages_block:
+            print(f"Skipping {key}: no passages in {INPUT_FILE}.")
+            continue
+        prompts[key] = build_prompt(data, passages_block)
+    prompts = dict(list(prompts.items())[: args.limit])
 
-        response = client.messages.create(
-            model=MODEL,
-            max_tokens=600,
-            system=SYSTEM_PROMPT,
-            messages=[{"role": "user", "content": prompt}],
-        )
-        description = response.content[0].text.strip()
+    print(f"{len(prompts)} descriptions to generate with {args.model}.")
+    if args.dry_run:
+        print("\n".join(prompts))
+        return
+    if not prompts:
+        return
 
-        output[key]["description"] = description
+    def save(key, text):
+        output[key]["description"] = text
+        save_json(OUTPUT_FILE, output)
 
-        with open(OUTPUT_FILE, "w") as f:
-            json.dump(output, f, indent=2)
-
-    print(f"Done. Review {OUTPUT_FILE} and copy over {INPUT_FILE} when satisfied.")
+    failed = run(prompts, SYSTEM_PROMPT, args.model, save)
+    print(f"Done. Review {OUTPUT_FILE} and move it over {INPUT_FILE} when satisfied.")
+    if failed:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

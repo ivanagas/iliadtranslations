@@ -1,25 +1,26 @@
-# Regenerates the pairwise comparisons of every translator combination.
+# Writes the comparison for every pair of translators in translators.json.
+# By default only pairs missing from comparisons.json are generated.
 # Output is written to comparisons.staging.json so you can diff before committing.
 #
-# Setup:
-#   source env/bin/activate
-#   pip install anthropic python-dotenv
-#   echo "ANTHROPIC_API_KEY=sk-ant-..." >> .env
+# Setup: see "Python environment" in README.md. Model settings: generation.py.
 #
 # Run:
-#   python generate_comparisons.py
+#   python generate_comparisons.py                # missing pairs only
+#   python generate_comparisons.py --redo fagles  # rewrite every pair with Fagles
+#   python generate_comparisons.py --redo-all     # rewrite all of them
+#   Add --dry-run to list the work, or --limit 3 to try a few first.
 
-import json
+import argparse
 import os
+import sys
 from itertools import combinations
-from dotenv import load_dotenv
-import anthropic
 
-MODEL = "claude-sonnet-4-6"
+from generation import add_arguments, check_keys, load_json, run, save_json
+
 TRANSLATORS_FILE = "translators.json"
 PASSAGES_FILE = "passages.json"
+LIVE_FILE = "comparisons.json"
 OUTPUT_FILE = "comparisons.staging.json"
-SKIP_EXISTING = True  # set False to force regeneration of every pair
 
 SYSTEM_PROMPT = (
     "You are a comparative-literature reviewer helping a general reader choose "
@@ -47,6 +48,8 @@ You may include brief, relevant background about either translator (era, trainin
 
 Rules:
 - Neutral tone. Do not declare one better.
+- Quote the translations word for word.
+- Return only the two paragraphs, with no heading or preamble.
 - Ground stylistic claims in the passages above.
 - Two paragraphs, around 120 words each. Plain prose.
 - No hedging, no concluding "in summary" sentence.
@@ -58,7 +61,7 @@ Voice rules. Avoid AI-generated patterns:
 - No analogies. No "like X", "as if", "functions as", "a lens for", "a bridge between", "the engine of".
 - No bloated verbs. Use "is" and "has", not "serves as", "stands as", "marks a", "boasts a", "represents a", "offers a".
 - Banned vocabulary: delve, realm, intricate, intricacies, crucial, pivotal, meticulous, vibrant, underscore, leverage, testament, highlight, emphasize, showcase, foster, holistic, accentuate, transformative, seamless, elevate, immersive, dynamic, captivate, interplay, robust, nuanced, resonant.
-- No em dashes. Use commas, periods, colons, or parentheses.
+- No em dashes in your own sentences. Use commas, periods, colons, or parentheses. Keep any that appear inside a quotation.
 - No dead transitions: furthermore, additionally, moreover, that said.
 - Vary sentence length. Mix short and long."""
 
@@ -80,69 +83,69 @@ def build_passages_block(quotes_a, quotes_b, passages):
     return "\n\n---\n\n".join(blocks)
 
 
+def build_prompt(data_a, data_b, passages_block):
+    return PROMPT_TEMPLATE.format(
+        name_a=data_a["translator"],
+        year_a=data_a.get("year", "unknown"),
+        tags_a=", ".join(data_a.get("tags", [])) or "none",
+        name_b=data_b["translator"],
+        year_b=data_b.get("year", "unknown"),
+        tags_b=", ".join(data_b.get("tags", [])) or "none",
+        passages_block=passages_block,
+    )
+
+
 def main():
-    load_dotenv()
-    client = anthropic.Anthropic(api_key=os.getenv("ANTHROPIC_API_KEY"))
+    parser = argparse.ArgumentParser()
+    add_arguments(parser)
+    args = parser.parse_args()
 
-    with open(TRANSLATORS_FILE) as f:
-        translators = json.load(f)
-    with open(PASSAGES_FILE) as f:
-        passages = json.load(f)
+    translators = load_json(TRANSLATORS_FILE)
+    passages = load_json(PASSAGES_FILE)
+    output = load_json(LIVE_FILE)
+    check_keys(args.redo, translators)
 
+    # Keep comparisons from an earlier run that haven't been moved over yet.
     if os.path.exists(OUTPUT_FILE):
-        with open(OUTPUT_FILE) as f:
-            output = json.load(f)
-    else:
-        output = {}
+        output.update(load_json(OUTPUT_FILE))
 
-    pairs = list(combinations(translators.keys(), 2))
-    print(f"{len(pairs)} pairs to process.")
-
-    for index, (a, b) in enumerate(pairs, start=1):
+    prompts = {}
+    names = {}
+    for a, b in combinations(translators, 2):
+        # Reuse the existing key if this pair was published the other way round.
+        if f"{b}-vs-{a}" in output:
+            a, b = b, a
         key = f"{a}-vs-{b}"
-        alt_key = f"{b}-vs-{a}"
-
-        if SKIP_EXISTING and (key in output or alt_key in output):
-            print(f"[{index}/{len(pairs)}] {key} exists, skipping.")
+        redo = args.redo_all or a in args.redo or b in args.redo
+        if key in output and not redo:
             continue
-
-        data_a = translators[a]
-        data_b = translators[b]
-
         passages_block = build_passages_block(
-            data_a.get("quotes", {}),
-            data_b.get("quotes", {}),
+            translators[a].get("quotes", {}),
+            translators[b].get("quotes", {}),
             passages,
         )
+        if not passages_block:
+            print(f"Skipping {key}: no passages in common.")
+            continue
+        prompts[key] = build_prompt(translators[a], translators[b], passages_block)
+        names[key] = f"{a.capitalize()} vs {b.capitalize()}"
+    prompts = dict(list(prompts.items())[: args.limit])
 
-        prompt = PROMPT_TEMPLATE.format(
-            name_a=data_a["translator"],
-            year_a=data_a.get("year", "unknown"),
-            tags_a=", ".join(data_a.get("tags", [])) or "none",
-            name_b=data_b["translator"],
-            year_b=data_b.get("year", "unknown"),
-            tags_b=", ".join(data_b.get("tags", [])) or "none",
-            passages_block=passages_block,
-        )
+    print(f"{len(prompts)} comparisons to generate with {args.model}.")
+    if args.dry_run:
+        print("\n".join(prompts))
+        return
+    if not prompts:
+        return
 
-        print(f"[{index}/{len(pairs)}] generating {key}...")
-        response = client.messages.create(
-            model=MODEL,
-            max_tokens=900,
-            system=SYSTEM_PROMPT,
-            messages=[{"role": "user", "content": prompt}],
-        )
-        description = response.content[0].text.strip()
+    def save(key, text):
+        output[key] = {"name": names[key], "description": text}
+        save_json(OUTPUT_FILE, output)
 
-        output[key] = {
-            "name": f"{a.capitalize()} vs {b.capitalize()}",
-            "description": description,
-        }
-
-        with open(OUTPUT_FILE, "w") as f:
-            json.dump(output, f, indent=2)
-
-    print(f"Done. Review {OUTPUT_FILE} and copy over comparisons.json when satisfied.")
+    failed = run(prompts, SYSTEM_PROMPT, args.model, save)
+    print(f"Done. Review {OUTPUT_FILE} and move it over {LIVE_FILE} when satisfied.")
+    if failed:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
