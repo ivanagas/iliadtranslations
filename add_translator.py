@@ -1,5 +1,5 @@
 # Scaffolds a new translator entry in translators.json with empty placeholder fields.
-# Update `name` below, run the script, then fill in year, links, and quotes by hand.
+# Update `name` below, run the script, then fill in year, tags, meter, odyssey, links, and quotes by hand.
 # The `description` field is left blank — generate_descriptions.py will fill it in.
 #
 # Run:
@@ -23,6 +23,8 @@ new_entry = {
     "translator": name,
     "year": 1900,
     "tags": [],
+    "meter": "",
+    "odyssey": False,
     "links": {
         "amazon": "",
         "online": ""
