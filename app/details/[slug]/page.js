@@ -8,6 +8,8 @@ export default async function Details(props) {
   const { slug } = params
   const data = await getData(slug)
 
+  const reviews = await getReviews(slug)
+
   const comparisons = await getComparisons(slug)
   const comparisonList = Object.keys(comparisons);
 
@@ -62,6 +64,25 @@ export default async function Details(props) {
           <ReadLikeButtons slug={slug} />
         </div>
       </div>
+      {reviews.length > 0 && (
+        <>
+          <h2 className='text-3xl my-3'>Reviews and essays:</h2>
+          <ul className='list-disc list-outside ml-5 mb-3'>
+            {reviews.map((review) => (
+              <li key={review.url} className='mb-1'>
+                <Link
+                  href={review.url}
+                  className='underline hover:text-red-900'
+                >
+                  {review.title}
+                </Link>
+                {review.author && ` by ${review.author}`}, <em>{review.publication}</em>, {review.year}
+                {review.note && ` (${review.note})`}
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
       <h2 className='text-3xl my-3'>Passages:</h2>
       <Selector data={data}></Selector>
       <h2 className='text-3xl my-3'>Comparisons:</h2>
@@ -96,6 +117,13 @@ async function getData(slug) {
   const data = fs.readFileSync('translators.json');
   const jsonData = JSON.parse(data);
   return jsonData[slug];
+}
+
+async function getReviews(slug) {
+  const data = fs.readFileSync('reviews.json');
+  const jsonData = JSON.parse(data);
+
+  return jsonData.filter((review) => review.translations.includes(slug));
 }
 
 async function getComparisons(slug) {
