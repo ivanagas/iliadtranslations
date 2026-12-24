@@ -41,16 +41,17 @@ ANTHROPIC_API_KEY=sk-ant-...
    - Book 6, the leaves simile (line ~145)
    - Book 9, two fates / glory speech (line ~410)
    - Book 21, Achilles to Lycaon (line ~99)
-7. Run `python generate_descriptions.py` to generate the new description (and refresh existing ones).
-8. Run `python generate_comparisons.py` to generate pairwise comparisons with the new translator. `SKIP_EXISTING = True` means only new pairs are generated.
-9. Both scripts write to `*.staging.json` files. Diff against the live JSON, then copy over when satisfied.
+7. Run `python generate_descriptions.py` to write descriptions for translators that don't have one.
+8. Run `python generate_comparisons.py` to write the pairs missing from `comparisons.json`. Each new translator is compared with every other one, so use `--dry-run` to see how many that is, and `--limit 3` to check a few first.
+9. Both scripts write to `*.staging.json` files and print what the run cost. Diff against the live JSON, then move the staging file over it when satisfied (`mv comparisons.staging.json comparisons.json`). Text in a staging file takes precedence over the live file on the next run, so don't leave an old one around. If a run is interrupted, run the same command again to generate what is still missing.
 10. Commit.
 
-## Regenerate all descriptions and comparisons
+## Regenerate descriptions and comparisons
 
-To force a full regenerate (not just new entries):
+Both scripts take the same options:
 
-- `python generate_descriptions.py` always rewrites every description.
-- For comparisons, set `SKIP_EXISTING = False` in `generate_comparisons.py` and delete `comparisons.staging.json` first.
+- `--redo fagles pope` rewrites the text for those translators, for example after fixing a passage.
+- `--redo-all` rewrites everything.
+- `--model claude-haiku-5-5` uses a different model for one run. The default model is set in `generation.py`.
 
 The Greek passages used as context for both scripts live in `passages.json`.
