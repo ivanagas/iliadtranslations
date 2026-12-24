@@ -1,6 +1,6 @@
 import fs from 'fs'
 import Link from 'next/link'
-import Selector from './selector'
+import Compare from './compare-translations'
 import TranslationList from './translation-list'
 import { GFS_Neohellenic } from 'next/font/google'
 
@@ -14,6 +14,9 @@ export default async function Home() {
     { slug, translator, year, tags, meter, odyssey }
   ))
 
+  // The comparison also needs the passages
+  const comparable = translations.map((t) => ({ ...t, quotes: translatorData[t.slug].quotes }))
+
   const comparisonData = await getComparisons()
   const comparisonsList = Object.keys(comparisonData)
 
@@ -26,7 +29,7 @@ export default async function Home() {
         <p>To help you make this choice, this site lists some of the most popular translations with a summary and passages to see which you like best.</p>
         <h2 className={`${neohellenic.className} text-3xl sm:text-5xl my-5`}>Compare Translations</h2>
       </div>
-      <Selector data={translatorData}></Selector>
+      <Compare translations={comparable}></Compare>
       <div className='max-w-2xl mx-auto'>
         <h2 className={`${neohellenic.className} text-3xl sm:text-5xl my-5`}>Individual Translations</h2>
         <TranslationList translations={translations}></TranslationList>
