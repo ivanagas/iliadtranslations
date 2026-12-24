@@ -12,6 +12,10 @@ You can start editing the page by modifying `app/page.js`. The page auto-updates
 
 This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
 
+## Add reviews and essays
+
+Add them to `reviews.json`, and they show up on the details pages. Put each translator's key in `translations`; one review can cover several. `author` and `note` are optional.
+
 ## Python environment
 
 The scripts use the Anthropic SDK. Set up:
@@ -45,10 +49,6 @@ ANTHROPIC_API_KEY=sk-ant-...
 8. Run `python generate_comparisons.py` to generate pairwise comparisons with the new translator. `SKIP_EXISTING = True` means only new pairs are generated.
 9. Both scripts write to `*.staging.json` files. Diff against the live JSON, then copy over when satisfied.
 10. Commit.
-
-## Add reviews and essays
-
-Add them to `reviews.json`, and they show up on the details pages. Put each translator's key in `translations`; one review can cover several. `author` and `note` are optional.
 
 ## Regenerate all descriptions and comparisons
 
