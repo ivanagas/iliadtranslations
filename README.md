@@ -35,7 +35,6 @@ ANTHROPIC_API_KEY=sk-ant-...
 3. Run `python add_translator.py`. It scaffolds an entry in `new_translators.json`.
 4. Diff against `translators.json` and copy over when satisfied.
 5. Fill in `year`, `tags`, and `links` by hand.
-   Add reviews and essays to `reviews.json`. Put the translator's key in `translations`; one review can cover several.
 6. Add the five passages by searching the translation for:
    - Book 1, intro (lines 1-14)
    - Book 5, Athena to Diomedes about Tydeus (line ~800)
@@ -46,6 +45,10 @@ ANTHROPIC_API_KEY=sk-ant-...
 8. Run `python generate_comparisons.py` to generate pairwise comparisons with the new translator. `SKIP_EXISTING = True` means only new pairs are generated.
 9. Both scripts write to `*.staging.json` files. Diff against the live JSON, then copy over when satisfied.
 10. Commit.
+
+## Add reviews and essays
+
+Add them to `reviews.json`, and they show up on the details pages. Put each translator's key in `translations`; one review can cover several. `author` and `note` are optional.
 
 ## Regenerate all descriptions and comparisons
 
