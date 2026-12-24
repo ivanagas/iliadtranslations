@@ -35,6 +35,7 @@ ANTHROPIC_API_KEY=sk-ant-...
 3. Run `python add_translator.py`. It scaffolds an entry in `new_translators.json`.
 4. Diff against `translators.json` and copy over when satisfied.
 5. Fill in `year`, `tags`, and `links` by hand.
+   Add reviews and essays to `reviews.json`. Put the translator's key in `translations`; one review can cover several.
 6. Add the five passages by searching the translation for:
    - Book 1, intro (lines 1-14)
    - Book 5, Athena to Diomedes about Tydeus (line ~800)
