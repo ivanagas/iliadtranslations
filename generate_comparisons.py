@@ -49,6 +49,9 @@ You may include brief, relevant background about either translator (era, trainin
 Rules:
 - Neutral tone. Do not declare one better.
 - Quote the translations word for word, including punctuation. Never join separate phrases into one quotation.
+- The passages are excerpts that start and stop at different points in the Greek. Never say a translation omits, cuts, or drops something because it is missing before or after the excerpt.
+- Before saying a word, question, or image was added, check that the Greek has no equivalent.
+- Call the translations by their translators' names, never "Translation A" or "Translation B".
 - Check every book number, speaker, and line count against the passages before stating it.
 - State a translator's aims only if they published them. Otherwise describe what the passages show.
 - Plain text only, no Markdown or italics.
