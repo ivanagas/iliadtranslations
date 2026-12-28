@@ -45,7 +45,10 @@ Cover:
 You may include brief, relevant background about the translator (era, training, stated approach, reception) where you are confident. If you are not certain of a fact, omit it. Do not invent biographical or reception detail.
 
 Rules:
-- Quote the translations word for word.
+- Quote the translations word for word, including punctuation. Never join separate phrases into one quotation.
+- Check every book number, speaker, and line count against the passages before stating it.
+- State a translator's aims only if they published them. Otherwise describe what the passages show.
+- Plain text only, no Markdown or italics.
 - Return only the paragraph, with no heading or preamble.
 - Ground stylistic claims in the passages shown.
 - One paragraph, around 120 words. Plain prose.

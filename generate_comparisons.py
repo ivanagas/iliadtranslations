@@ -48,7 +48,10 @@ You may include brief, relevant background about either translator (era, trainin
 
 Rules:
 - Neutral tone. Do not declare one better.
-- Quote the translations word for word.
+- Quote the translations word for word, including punctuation. Never join separate phrases into one quotation.
+- Check every book number, speaker, and line count against the passages before stating it.
+- State a translator's aims only if they published them. Otherwise describe what the passages show.
+- Plain text only, no Markdown or italics.
 - Return only the two paragraphs, with no heading or preamble.
 - Ground stylistic claims in the passages above.
 - Two paragraphs, around 120 words each. Plain prose.
