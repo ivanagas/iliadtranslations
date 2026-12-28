@@ -1,6 +1,7 @@
 import fs from 'fs'
 import Link from 'next/link'
 import Selector from './selector'
+import TranslationList from './translation-list'
 import { GFS_Neohellenic } from 'next/font/google'
 
 const neohellenic  = GFS_Neohellenic({ subsets: ['greek'], weight: '400' })
@@ -8,7 +9,10 @@ const neohellenic  = GFS_Neohellenic({ subsets: ['greek'], weight: '400' })
 export default async function Home() {
 
   const translatorData = await getTranslators()
-  const translators = Object.keys(translatorData)
+  // Only send the list what it needs, not every quote and description
+  const translations = Object.entries(translatorData).map(([slug, { translator, year, tags, meter, odyssey }]) => (
+    { slug, translator, year, tags, meter, odyssey }
+  ))
 
   const comparisonData = await getComparisons()
   const comparisonsList = Object.keys(comparisonData)
@@ -25,18 +29,7 @@ export default async function Home() {
       <Selector data={translatorData}></Selector>
       <div className='max-w-2xl mx-auto'>
         <h2 className={`${neohellenic.className} text-3xl sm:text-5xl my-5`}>Individual Translations</h2>
-        <ul className='grid grid-cols-2'>
-          {translators.map((translator) => (
-            <li key={translator}>
-              <Link 
-                href={`/details/${translator}`}
-                className='underline hover:text-red-900'
-              >
-                {translatorData[translator].translator}
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <TranslationList translations={translations}></TranslationList>
         <p className='my-5'>
           <Link className='underline hover:text-red-900' href="/tag/free">
             Free

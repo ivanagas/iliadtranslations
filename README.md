@@ -34,7 +34,10 @@ ANTHROPIC_API_KEY=sk-ant-...
 2. Edit `add_translator.py` and set `name = "<Translator Name>"`.
 3. Run `python add_translator.py`. It scaffolds an entry in `new_translators.json`.
 4. Diff against `translators.json` and copy over when satisfied.
-5. Fill in `year`, `tags`, and `links` by hand.
+5. Fill in `year`, `tags`, `meter`, `odyssey`, and `links` by hand. The homepage filters use these:
+   - `tags`: `verse` and/or `prose`, plus `free` if it can be read online
+   - `meter`: for verse only. Use `Blank verse`, `Hexameter`, `Rhymed couplets` (including fourteeners), or `Loose or free verse`. A new value becomes its own filter.
+   - `odyssey`: `true` if the translator also published an Odyssey
 6. Add the five passages by searching the translation for:
    - Book 1, intro (lines 1-14)
    - Book 5, Athena to Diomedes about Tydeus (line ~800)
