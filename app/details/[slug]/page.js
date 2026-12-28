@@ -64,6 +64,8 @@ export default async function Details(props) {
           <ReadLikeButtons slug={slug} />
         </div>
       </div>
+      <h2 className='text-3xl my-3'>Passages:</h2>
+      <Selector data={data}></Selector>
       {reviews.length > 0 && (
         <>
           <h2 className='text-3xl my-3'>Reviews and essays:</h2>
@@ -83,8 +85,6 @@ export default async function Details(props) {
           </ul>
         </>
       )}
-      <h2 className='text-3xl my-3'>Passages:</h2>
-      <Selector data={data}></Selector>
       <h2 className='text-3xl my-3'>Comparisons:</h2>
       <ul className='grid grid-cols-2 mb-3'>
       {comparisonList.map((comparison) => (
