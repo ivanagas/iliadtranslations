@@ -1,1 +1,49 @@
 @import "tailwindcss";
+
+/*
+ * Passages. A line of verse always stays on one line, so instead of wrapping,
+ * the text shrinks to fit the space, down to 12px. Anything still too long
+ * scrolls sideways. The --*-em variables are widths in em, set by the components.
+ */
+.passage {
+  --space: min(100vw - 2.5rem, 42rem);
+  font-size: clamp(0.75rem, calc(var(--space) / var(--passage-em)), 1.125rem);
+}
+
+.verse {
+  white-space: nowrap;
+}
+
+.passage-columns {
+  --gaps: calc((var(--columns) - 1) * 1.5rem);
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.passage-columns > * {
+  flex-shrink: 0;
+  min-width: 85%;
+  scroll-snap-align: start;
+}
+
+/* From tablets up, every column shares one text size so they compare fairly */
+@media (min-width: 48rem) {
+  .passage-columns {
+    display: grid;
+    grid-template-columns: var(--column-widths);
+    font-size: clamp(0.75rem, calc((min(100vw - 3rem, var(--max-width)) - var(--gaps)) / var(--columns-em)), 1.125rem);
+    max-width: var(--max-width);
+    margin-inline: auto;
+    scroll-snap-type: none;
+  }
+
+  .passage-columns > * {
+    min-width: 0;
+  }
+
+  .passage-columns .passage {
+    font-size: inherit;
+  }
+}

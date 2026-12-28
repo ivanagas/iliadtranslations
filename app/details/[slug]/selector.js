@@ -30,7 +30,35 @@ export default function Selector(props) {
           </button>
         ))}
       </div>
+      <PageLinks source={props.sources?.[selectedPassage]} />
       <p className='my-2 leading-relaxed'>{formatPassage(translator.quotes[selectedPassage])}</p>
     </div>
+  )
+}
+
+// Links to where the passage is printed, from page_sources.json
+function PageLinks({ source }) {
+  if (!source) return null
+
+  const link = (page, text) => (
+    <a href={page.url} className='underline hover:text-red-900'>{text}</a>
+  )
+
+  // Web editions have no page numbers
+  if (!source.pages[0].page) {
+    return <p className='mt-3 text-sm text-gray-600'>{link(source.pages[0], 'See this passage online')}</p>
+  }
+
+  return (
+    <p className='mt-3 text-sm text-gray-600'>
+      {source.quotedIn ? `Quoted in ${source.quotedIn}, ` : 'See it in the book: '}
+      {source.volume && `volume ${source.volume}, `}
+      {source.pages.map((page, i) => (
+        <React.Fragment key={page.url}>
+          {i > 0 && ' and '}
+          {link(page, `page ${page.page}`)}
+        </React.Fragment>
+      ))}
+    </p>
   )
 }
