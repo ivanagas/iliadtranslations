@@ -1,0 +1,1626 @@
+{
+  "hobbes": {
+    "books": [
+      {
+        "url": "https://archive.org/details/homerhobbesiliads"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/homerhobbesiliads/page/n18/mode/1up",
+            "image": "page-scans/hobbes/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 80,
+            "url": "https://archive.org/details/homerhobbesiliads/page/n97/mode/1up",
+            "image": "page-scans/hobbes/book-5-page-80.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 86,
+            "url": "https://archive.org/details/homerhobbesiliads/page/n103/mode/1up",
+            "image": "page-scans/hobbes/book-6-page-86.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 131,
+            "url": "https://archive.org/details/homerhobbesiliads/page/n148/mode/1up",
+            "image": "page-scans/hobbes/book-9-page-131.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 316,
+            "url": "https://archive.org/details/homerhobbesiliads/page/n333/mode/1up",
+            "image": "page-scans/hobbes/book-21-page-316.webp"
+          }
+        ]
+      }
+    }
+  },
+  "macpherson": {
+    "books": [
+      {
+        "url": "https://archive.org/details/bim_eighteenth-century_the-iliad-of-homer-tran_homer_1773_1",
+        "volume": 1
+      },
+      {
+        "url": "https://archive.org/details/bim_eighteenth-century_the-iliad-of-homer-tran_homer_1773_2",
+        "volume": 2
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/bim_eighteenth-century_the-iliad-of-homer-tran_homer_1773_1/page/n24/mode/1up",
+            "image": "page-scans/macpherson/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 162,
+            "url": "https://archive.org/details/bim_eighteenth-century_the-iliad-of-homer-tran_homer_1773_1/page/n185/mode/1up",
+            "image": "page-scans/macpherson/book-5-page-162.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 174,
+            "url": "https://archive.org/details/bim_eighteenth-century_the-iliad-of-homer-tran_homer_1773_1/page/n197/mode/1up",
+            "image": "page-scans/macpherson/book-6-page-174.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 266,
+            "url": "https://archive.org/details/bim_eighteenth-century_the-iliad-of-homer-tran_homer_1773_1/page/n289/mode/1up",
+            "image": "page-scans/macpherson/book-9-page-266.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 297,
+            "url": "https://archive.org/details/bim_eighteenth-century_the-iliad-of-homer-tran_homer_1773_2/page/n300/mode/1up",
+            "image": "page-scans/macpherson/book-21-page-297.webp"
+          },
+          {
+            "page": 298,
+            "url": "https://archive.org/details/bim_eighteenth-century_the-iliad-of-homer-tran_homer_1773_2/page/n301/mode/1up",
+            "image": "page-scans/macpherson/book-21-page-298.webp"
+          }
+        ],
+        "volume": 2
+      }
+    }
+  },
+  "cowper": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadodysseyofho01home"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 3,
+            "url": "https://archive.org/details/iliadodysseyofho01home/page/n36/mode/1up",
+            "image": "page-scans/cowper/book-1-page-3.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 141,
+            "url": "https://archive.org/details/iliadodysseyofho01home/page/n174/mode/1up",
+            "image": "page-scans/cowper/book-5-page-141.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 151,
+            "url": "https://archive.org/details/iliadodysseyofho01home/page/n184/mode/1up",
+            "image": "page-scans/cowper/book-6-page-151.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 229,
+            "url": "https://archive.org/details/iliadodysseyofho01home/page/n262/mode/1up",
+            "image": "page-scans/cowper/book-9-page-229.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 553,
+            "url": "https://archive.org/details/iliadodysseyofho01home/page/n586/mode/1up",
+            "image": "page-scans/cowper/book-21-page-553.webp"
+          },
+          {
+            "page": 554,
+            "url": "https://archive.org/details/iliadodysseyofho01home/page/n587/mode/1up",
+            "image": "page-scans/cowper/book-21-page-554.webp"
+          }
+        ]
+      }
+    }
+  },
+  "morrice": {
+    "books": [
+      {
+        "url": "https://archive.org/details/homeriliadof00homerich"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/homeriliadof00homerich/page/n16/mode/1up",
+            "image": "page-scans/morrice/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 141,
+            "url": "https://archive.org/details/homeriliadof00homerich/page/n156/mode/1up",
+            "image": "page-scans/morrice/book-5-page-141.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 151,
+            "url": "https://archive.org/details/homeriliadof00homerich/page/n166/mode/1up",
+            "image": "page-scans/morrice/book-6-page-151.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 232,
+            "url": "https://archive.org/details/homeriliadof00homerich/page/n247/mode/1up",
+            "image": "page-scans/morrice/book-9-page-232.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 229,
+            "url": "https://archive.org/details/homeriliadof00homerich/page/n578/mode/1up",
+            "image": "page-scans/morrice/book-21-page-229.webp"
+          }
+        ]
+      }
+    }
+  },
+  "sotheby": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadodyssey01home",
+        "volume": 1
+      },
+      {
+        "url": "https://archive.org/details/iliadodyssey02home",
+        "volume": 2
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 3,
+            "url": "https://archive.org/details/iliadodyssey01home/page/n12/mode/1up",
+            "image": "page-scans/sotheby/book-1-page-3.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 177,
+            "url": "https://archive.org/details/iliadodyssey01home/page/n186/mode/1up",
+            "image": "page-scans/sotheby/book-5-page-177.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 192,
+            "url": "https://archive.org/details/iliadodyssey01home/page/n201/mode/1up",
+            "image": "page-scans/sotheby/book-6-page-192.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 288,
+            "url": "https://archive.org/details/iliadodyssey01home/page/n297/mode/1up",
+            "image": "page-scans/sotheby/book-9-page-288.webp"
+          },
+          {
+            "page": 289,
+            "url": "https://archive.org/details/iliadodyssey01home/page/n298/mode/1up",
+            "image": "page-scans/sotheby/book-9-page-289.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 286,
+            "url": "https://archive.org/details/iliadodyssey02home/page/n293/mode/1up",
+            "image": "page-scans/sotheby/book-21-page-286.webp"
+          }
+        ],
+        "volume": 2
+      }
+    }
+  },
+  "brandreth": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadhomer01unkngoog"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/iliadhomer01unkngoog/page/n21/mode/1up",
+            "image": "page-scans/brandreth/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 116,
+            "url": "https://archive.org/details/iliadhomer01unkngoog/page/n136/mode/1up",
+            "image": "page-scans/brandreth/book-5-page-116.webp"
+          },
+          {
+            "page": 117,
+            "url": "https://archive.org/details/iliadhomer01unkngoog/page/n137/mode/1up",
+            "image": "page-scans/brandreth/book-5-page-117.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 126,
+            "url": "https://archive.org/details/iliadhomer01unkngoog/page/n146/mode/1up",
+            "image": "page-scans/brandreth/book-6-page-126.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 191,
+            "url": "https://archive.org/details/iliadhomer01unkngoog/page/n211/mode/1up",
+            "image": "page-scans/brandreth/book-9-page-191.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 404,
+            "url": "https://www.google.com/books/edition/_/x_cDAAAAQAAJ?gbpv=1&pg=PA404&bsq=why%20friend%20dost%20thou%20lament",
+            "image": "page-scans/brandreth/book-21-page-404.webp"
+          }
+        ],
+        "quotedIn": "The Christian Remembrancer, 1846"
+      }
+    }
+  },
+  "buckley": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadofhomerlite00homeuoft"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/iliadofhomerlite00homeuoft/page/n10/mode/1up",
+            "image": "page-scans/buckley/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 103,
+            "url": "https://archive.org/details/iliadofhomerlite00homeuoft/page/n112/mode/1up",
+            "image": "page-scans/buckley/book-5-page-103.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 110,
+            "url": "https://archive.org/details/iliadofhomerlite00homeuoft/page/n119/mode/1up",
+            "image": "page-scans/buckley/book-6-page-110.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 162,
+            "url": "https://archive.org/details/iliadofhomerlite00homeuoft/page/n171/mode/1up",
+            "image": "page-scans/buckley/book-9-page-162.webp"
+          },
+          {
+            "page": 163,
+            "url": "https://archive.org/details/iliadofhomerlite00homeuoft/page/n172/mode/1up",
+            "image": "page-scans/buckley/book-9-page-163.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 387,
+            "url": "https://archive.org/details/iliadofhomerlite00homeuoft/page/n396/mode/1up",
+            "image": "page-scans/buckley/book-21-page-387.webp"
+          }
+        ]
+      }
+    }
+  },
+  "barter": {
+    "books": [
+      {
+        "url": "https://archive.org/details/notesiliad00homerich"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/notesiliad00homerich/page/n38/mode/1up",
+            "image": "page-scans/barter/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 134,
+            "url": "https://archive.org/details/notesiliad00homerich/page/n171/mode/1up",
+            "image": "page-scans/barter/book-5-page-134.webp"
+          },
+          {
+            "page": 135,
+            "url": "https://archive.org/details/notesiliad00homerich/page/n172/mode/1up",
+            "image": "page-scans/barter/book-5-page-135.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 144,
+            "url": "https://archive.org/details/notesiliad00homerich/page/n181/mode/1up",
+            "image": "page-scans/barter/book-6-page-144.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 218,
+            "url": "https://archive.org/details/notesiliad00homerich/page/n255/mode/1up",
+            "image": "page-scans/barter/book-9-page-218.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 506,
+            "url": "https://archive.org/details/notesiliad00homerich/page/n543/mode/1up",
+            "image": "page-scans/barter/book-21-page-506.webp"
+          }
+        ]
+      }
+    }
+  },
+  "newman": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadhomerfaith00newmgoog"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/iliadhomerfaith00newmgoog/page/n31/mode/1up",
+            "image": "page-scans/newman/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 96,
+            "url": "https://archive.org/details/iliadhomerfaith00newmgoog/page/n126/mode/1up",
+            "image": "page-scans/newman/book-5-page-96.webp"
+          },
+          {
+            "page": 97,
+            "url": "https://archive.org/details/iliadhomerfaith00newmgoog/page/n127/mode/1up",
+            "image": "page-scans/newman/book-5-page-97.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 103,
+            "url": "https://archive.org/details/iliadhomerfaith00newmgoog/page/n133/mode/1up",
+            "image": "page-scans/newman/book-6-page-103.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 156,
+            "url": "https://archive.org/details/iliadhomerfaith00newmgoog/page/n186/mode/1up",
+            "image": "page-scans/newman/book-9-page-156.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 362,
+            "url": "https://archive.org/details/iliadhomerfaith00newmgoog/page/n392/mode/1up",
+            "image": "page-scans/newman/book-21-page-362.webp"
+          },
+          {
+            "page": 363,
+            "url": "https://archive.org/details/iliadhomerfaith00newmgoog/page/n393/mode/1up",
+            "image": "page-scans/newman/book-21-page-363.webp"
+          }
+        ]
+      }
+    }
+  },
+  "wright": {
+    "books": [
+      {
+        "url": "https://archive.org/details/wrighthomer00homerich",
+        "volume": 1
+      },
+      {
+        "url": "https://www.google.com/books/edition/_/LDAWDVb-rYQC",
+        "volume": 2
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/wrighthomer00homerich/page/n24/mode/1up",
+            "image": "page-scans/wright/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 179,
+            "url": "https://archive.org/details/wrighthomer00homerich/page/n202/mode/1up",
+            "image": "page-scans/wright/book-5-page-179.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 192,
+            "url": "https://archive.org/details/wrighthomer00homerich/page/n215/mode/1up",
+            "image": "page-scans/wright/book-6-page-192.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 291,
+            "url": "https://archive.org/details/wrighthomer00homerich/page/n314/mode/1up",
+            "image": "page-scans/wright/book-9-page-291.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 291,
+            "url": "https://www.google.com/books/edition/_/LDAWDVb-rYQC?gbpv=1&bsq=why%20shouldst%20thou%20yield%20to%20grief",
+            "image": "page-scans/wright/book-21-page-291.webp"
+          },
+          {
+            "page": 292,
+            "url": "https://www.google.com/books/edition/_/LDAWDVb-rYQC?gbpv=1&pg=PA292",
+            "image": "page-scans/wright/book-21-page-292.webp"
+          }
+        ],
+        "volume": 2
+      }
+    }
+  },
+  "derby": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadthe01home",
+        "volume": 1
+      },
+      {
+        "url": "https://archive.org/details/iliadthe02home",
+        "volume": 2
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/iliadthe01home/page/n16/mode/1up",
+            "image": "page-scans/derby/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 177,
+            "url": "https://archive.org/details/iliadthe01home/page/n192/mode/1up",
+            "image": "page-scans/derby/book-5-page-177.webp"
+          },
+          {
+            "page": 178,
+            "url": "https://archive.org/details/iliadthe01home/page/n193/mode/1up",
+            "image": "page-scans/derby/book-5-page-178.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 190,
+            "url": "https://archive.org/details/iliadthe01home/page/n205/mode/1up",
+            "image": "page-scans/derby/book-6-page-190.webp"
+          },
+          {
+            "page": 191,
+            "url": "https://archive.org/details/iliadthe01home/page/n206/mode/1up",
+            "image": "page-scans/derby/book-6-page-191.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 288,
+            "url": "https://archive.org/details/iliadthe01home/page/n303/mode/1up",
+            "image": "page-scans/derby/book-9-page-288.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 286,
+            "url": "https://archive.org/details/iliadthe02home/page/n295/mode/1up",
+            "image": "page-scans/derby/book-21-page-286.webp"
+          }
+        ],
+        "volume": 2
+      }
+    }
+  },
+  "norgate": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadorachillesw00homeuoft"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/iliadorachillesw00homeuoft/page/n12/mode/1up",
+            "image": "page-scans/norgate/book-1-page-1.webp"
+          },
+          {
+            "page": 2,
+            "url": "https://archive.org/details/iliadorachillesw00homeuoft/page/n13/mode/1up",
+            "image": "page-scans/norgate/book-1-page-2.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 148,
+            "url": "https://archive.org/details/iliadorachillesw00homeuoft/page/n159/mode/1up",
+            "image": "page-scans/norgate/book-5-page-148.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 159,
+            "url": "https://archive.org/details/iliadorachillesw00homeuoft/page/n170/mode/1up",
+            "image": "page-scans/norgate/book-6-page-159.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 241,
+            "url": "https://archive.org/details/iliadorachillesw00homeuoft/page/n252/mode/1up",
+            "image": "page-scans/norgate/book-9-page-241.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 576,
+            "url": "https://archive.org/details/iliadorachillesw00homeuoft/page/n587/mode/1up",
+            "image": "page-scans/norgate/book-21-page-576.webp"
+          }
+        ]
+      }
+    }
+  },
+  "dart": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadinenglhexa00homegoog"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/iliadinenglhexa00homegoog/page/n14/mode/1up",
+            "image": "page-scans/dart/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 121,
+            "url": "https://archive.org/details/iliadinenglhexa00homegoog/page/n132/mode/1up",
+            "image": "page-scans/dart/book-5-page-121.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 130,
+            "url": "https://archive.org/details/iliadinenglhexa00homegoog/page/n141/mode/1up",
+            "image": "page-scans/dart/book-6-page-130.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 197,
+            "url": "https://archive.org/details/iliadinenglhexa00homegoog/page/n208/mode/1up",
+            "image": "page-scans/dart/book-9-page-197.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 459,
+            "url": "https://archive.org/details/iliadinenglhexa00homegoog/page/n470/mode/1up",
+            "image": "page-scans/dart/book-21-page-459.webp"
+          }
+        ]
+      }
+    }
+  },
+  "simcox": {
+    "books": [
+      {
+        "url": "https://archive.org/details/cu31924026468482"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/cu31924026468482/page/n12/mode/1up",
+            "image": "page-scans/simcox/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 102,
+            "url": "https://archive.org/details/cu31924026468482/page/n113/mode/1up",
+            "image": "page-scans/simcox/book-5-page-102.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 110,
+            "url": "https://archive.org/details/cu31924026468482/page/n121/mode/1up",
+            "image": "page-scans/simcox/book-6-page-110.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 166,
+            "url": "https://archive.org/details/cu31924026468482/page/n177/mode/1up",
+            "image": "page-scans/simcox/book-9-page-166.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 400,
+            "url": "https://archive.org/details/cu31924026468482/page/n411/mode/1up",
+            "image": "page-scans/simcox/book-21-page-400.webp"
+          }
+        ]
+      }
+    }
+  },
+  "worsley": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadhomertrans00conigoog",
+        "volume": 1
+      },
+      {
+        "url": "https://archive.org/details/iliadhomertrans01conigoog",
+        "volume": 2
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/iliadhomertrans00conigoog/page/n27/mode/1up",
+            "image": "page-scans/worsley/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 144,
+            "url": "https://archive.org/details/iliadhomertrans00conigoog/page/n170/mode/1up",
+            "image": "page-scans/worsley/book-5-page-144.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 154,
+            "url": "https://archive.org/details/iliadhomertrans00conigoog/page/n180/mode/1up",
+            "image": "page-scans/worsley/book-6-page-154.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 232,
+            "url": "https://archive.org/details/iliadhomertrans00conigoog/page/n258/mode/1up",
+            "image": "page-scans/worsley/book-9-page-232.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 215,
+            "url": "https://archive.org/details/iliadhomertrans01conigoog/page/n249/mode/1up",
+            "image": "page-scans/worsley/book-21-page-215.webp"
+          }
+        ],
+        "volume": 2
+      }
+    }
+  },
+  "blackie": {
+    "books": [
+      {
+        "url": "https://archive.org/details/homerandiliad00blacgoog",
+        "volume": 1
+      },
+      {
+        "url": "https://archive.org/details/homeriliad33homeuoft",
+        "volume": 3
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 3,
+            "url": "https://archive.org/details/homerandiliad00blacgoog/page/n20/mode/1up",
+            "image": "page-scans/blackie/book-1-page-3.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 176,
+            "url": "https://archive.org/details/homerandiliad00blacgoog/page/n227/mode/1up",
+            "image": "page-scans/blackie/book-5-page-176.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 190,
+            "url": "https://archive.org/details/homerandiliad00blacgoog/page/n241/mode/1up",
+            "image": "page-scans/blackie/book-6-page-190.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 289,
+            "url": "https://archive.org/details/homerandiliad00blacgoog/page/n342/mode/1up",
+            "image": "page-scans/blackie/book-9-page-289.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 296,
+            "url": "https://archive.org/details/homeriliad33homeuoft/page/n303/mode/1up",
+            "image": "page-scans/blackie/book-21-page-296.webp"
+          }
+        ],
+        "volume": 3
+      }
+    }
+  },
+  "herschel": {
+    "books": [
+      {
+        "url": "https://archive.org/details/india.history.resource.74191"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 3,
+            "url": "https://archive.org/details/india.history.resource.74191/page/n24/mode/1up",
+            "image": "page-scans/herschel/book-1-page-3.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 112,
+            "url": "https://archive.org/details/india.history.resource.74191/page/n133/mode/1up",
+            "image": "page-scans/herschel/book-5-page-112.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 121,
+            "url": "https://archive.org/details/india.history.resource.74191/page/n142/mode/1up",
+            "image": "page-scans/herschel/book-6-page-121.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 185,
+            "url": "https://archive.org/details/india.history.resource.74191/page/n206/mode/1up",
+            "image": "page-scans/herschel/book-9-page-185.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 456,
+            "url": "https://archive.org/details/india.history.resource.74191/page/n477/mode/1up",
+            "image": "page-scans/herschel/book-21-page-456.webp"
+          }
+        ]
+      }
+    }
+  },
+  "cochrane": {
+    "books": [
+      {
+        "url": "https://archive.org/details/homersiliadtrin00homegoog"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 9,
+            "url": "https://archive.org/details/homersiliadtrin00homegoog/page/n20/mode/1up",
+            "image": "page-scans/cochrane/book-1-page-9.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 95,
+            "url": "https://archive.org/details/homersiliadtrin00homegoog/page/n110/mode/1up",
+            "image": "page-scans/cochrane/book-5-page-95.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 101,
+            "url": "https://archive.org/details/homersiliadtrin00homegoog/page/n116/mode/1up",
+            "image": "page-scans/cochrane/book-6-page-101.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 149,
+            "url": "https://archive.org/details/homersiliadtrin00homegoog/page/n166/mode/1up",
+            "image": "page-scans/cochrane/book-9-page-149.webp"
+          },
+          {
+            "page": 150,
+            "url": "https://archive.org/details/homersiliadtrin00homegoog/page/n167/mode/1up",
+            "image": "page-scans/cochrane/book-9-page-150.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 342,
+            "url": "https://archive.org/details/homersiliadtrin00homegoog/page/n365/mode/1up",
+            "image": "page-scans/cochrane/book-21-page-342.webp"
+          },
+          {
+            "page": 343,
+            "url": "https://archive.org/details/homersiliadtrin00homegoog/page/n366/mode/1up",
+            "image": "page-scans/cochrane/book-21-page-343.webp"
+          }
+        ]
+      }
+    }
+  },
+  "merivale": {
+    "books": [
+      {
+        "url": "https://archive.org/details/homersiliadineng00home",
+        "volume": 2
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/homersiliadineng00home/page/n16/mode/1up",
+            "image": "page-scans/merivale/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 126,
+            "url": "https://archive.org/details/homersiliadineng00home/page/n141/mode/1up",
+            "image": "page-scans/merivale/book-5-page-126.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 135,
+            "url": "https://archive.org/details/homersiliadineng00home/page/n150/mode/1up",
+            "image": "page-scans/merivale/book-6-page-135.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 202,
+            "url": "https://archive.org/details/homersiliadineng00home/page/n217/mode/1up",
+            "image": "page-scans/merivale/book-9-page-202.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 198,
+            "url": "https://archive.org/details/homersiliadineng00home/page/n503/mode/1up",
+            "image": "page-scans/merivale/book-21-page-198.webp"
+          }
+        ],
+        "volume": 2
+      }
+    }
+  },
+  "bryant": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadofhomertran01homeuoft",
+        "volume": 1
+      },
+      {
+        "url": "https://archive.org/details/iliadofhomertran02homeuoft",
+        "volume": 2
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/iliadofhomertran01homeuoft/page/n26/mode/1up",
+            "image": "page-scans/bryant/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 147,
+            "url": "https://archive.org/details/iliadofhomertran01homeuoft/page/n172/mode/1up",
+            "image": "page-scans/bryant/book-5-page-147.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 157,
+            "url": "https://archive.org/details/iliadofhomertran01homeuoft/page/n182/mode/1up",
+            "image": "page-scans/bryant/book-6-page-157.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 238,
+            "url": "https://archive.org/details/iliadofhomertran01homeuoft/page/n263/mode/1up",
+            "image": "page-scans/bryant/book-9-page-238.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 236,
+            "url": "https://archive.org/details/iliadofhomertran02homeuoft/page/n249/mode/1up",
+            "image": "page-scans/bryant/book-21-page-236.webp"
+          }
+        ],
+        "volume": 2
+      }
+    }
+  },
+  "cordery": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadhomer02cordgoog",
+        "volume": 1
+      },
+      {
+        "url": "https://archive.org/details/iliadhomer01cordgoog",
+        "volume": 2
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/iliadhomer02cordgoog/page/n19/mode/1up",
+            "image": "page-scans/cordery/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 150,
+            "url": "https://archive.org/details/iliadhomer02cordgoog/page/n168/mode/1up",
+            "image": "page-scans/cordery/book-5-page-150.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 162,
+            "url": "https://archive.org/details/iliadhomer02cordgoog/page/n181/mode/1up",
+            "image": "page-scans/cordery/book-6-page-162.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 244,
+            "url": "https://archive.org/details/iliadhomer02cordgoog/page/n263/mode/1up",
+            "image": "page-scans/cordery/book-9-page-244.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 247,
+            "url": "https://archive.org/details/iliadhomer01cordgoog/page/n255/mode/1up",
+            "image": "page-scans/cordery/book-21-page-247.webp"
+          },
+          {
+            "page": 248,
+            "url": "https://archive.org/details/iliadhomer01cordgoog/page/n256/mode/1up",
+            "image": "page-scans/cordery/book-21-page-248.webp"
+          }
+        ],
+        "volume": 2
+      }
+    }
+  },
+  "cayley": {
+    "books": [
+      {
+        "url": "https://archive.org/details/homeriliad00homerich"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/homeriliad00homerich/page/n10/mode/1up",
+            "image": "page-scans/cayley/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 87,
+            "url": "https://archive.org/details/homeriliad00homerich/page/n96/mode/1up",
+            "image": "page-scans/cayley/book-5-page-87.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 93,
+            "url": "https://archive.org/details/homeriliad00homerich/page/n102/mode/1up",
+            "image": "page-scans/cayley/book-6-page-93.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 141,
+            "url": "https://archive.org/details/homeriliad00homerich/page/n148/mode/1up",
+            "image": "page-scans/cayley/book-9-page-141.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 341,
+            "url": "https://archive.org/details/homeriliad00homerich/page/n348/mode/1up",
+            "image": "page-scans/cayley/book-21-page-341.webp"
+          }
+        ]
+      }
+    }
+  },
+  "lang": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadofhomerdone00homeuoft"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/iliadofhomerdone00homeuoft/page/n14/mode/1up",
+            "image": "page-scans/lang/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 107,
+            "url": "https://archive.org/details/iliadofhomerdone00homeuoft/page/n120/mode/1up",
+            "image": "page-scans/lang/book-5-page-107.webp"
+          },
+          {
+            "page": 108,
+            "url": "https://archive.org/details/iliadofhomerdone00homeuoft/page/n121/mode/1up",
+            "image": "page-scans/lang/book-5-page-108.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 115,
+            "url": "https://archive.org/details/iliadofhomerdone00homeuoft/page/n128/mode/1up",
+            "image": "page-scans/lang/book-6-page-115.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 173,
+            "url": "https://archive.org/details/iliadofhomerdone00homeuoft/page/n186/mode/1up",
+            "image": "page-scans/lang/book-9-page-173.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 418,
+            "url": "https://archive.org/details/iliadofhomerdone00homeuoft/page/n431/mode/1up",
+            "image": "page-scans/lang/book-21-page-418.webp"
+          }
+        ]
+      }
+    }
+  },
+  "way": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadhomer01home",
+        "volume": 1
+      },
+      {
+        "url": "https://archive.org/details/iliadhomer02home",
+        "volume": 2
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/iliadhomer01home/page/n20/mode/1up",
+            "image": "page-scans/way/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 137,
+            "url": "https://archive.org/details/iliadhomer01home/page/n156/mode/1up",
+            "image": "page-scans/way/book-5-page-137.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 147,
+            "url": "https://archive.org/details/iliadhomer01home/page/n166/mode/1up",
+            "image": "page-scans/way/book-6-page-147.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 222,
+            "url": "https://archive.org/details/iliadhomer01home/page/n241/mode/1up",
+            "image": "page-scans/way/book-9-page-222.webp"
+          },
+          {
+            "page": 223,
+            "url": "https://archive.org/details/iliadhomer01home/page/n242/mode/1up",
+            "image": "page-scans/way/book-9-page-223.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 224,
+            "url": "https://archive.org/details/iliadhomer02home/page/n239/mode/1up",
+            "image": "page-scans/way/book-21-page-224.webp"
+          }
+        ],
+        "volume": 2
+      }
+    }
+  },
+  "purves": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadhomertrans00abbogoog"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/iliadhomertrans00abbogoog/page/n60/mode/1up",
+            "image": "page-scans/purves/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 95,
+            "url": "https://archive.org/details/iliadhomertrans00abbogoog/page/n154/mode/1up",
+            "image": "page-scans/purves/book-5-page-95.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 102,
+            "url": "https://archive.org/details/iliadhomertrans00abbogoog/page/n161/mode/1up",
+            "image": "page-scans/purves/book-6-page-102.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 154,
+            "url": "https://archive.org/details/iliadhomertrans00abbogoog/page/n213/mode/1up",
+            "image": "page-scans/purves/book-9-page-154.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 366,
+            "url": "https://archive.org/details/iliadhomertrans00abbogoog/page/n425/mode/1up",
+            "image": "page-scans/purves/book-21-page-366.webp"
+          }
+        ]
+      }
+    }
+  },
+  "lewis": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadhomertrans00lewigoog"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/iliadhomertrans00lewigoog/page/n21/mode/1up",
+            "image": "page-scans/lewis/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 165,
+            "url": "https://archive.org/details/iliadhomertrans00lewigoog/page/n185/mode/1up",
+            "image": "page-scans/lewis/book-5-page-165.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 178,
+            "url": "https://archive.org/details/iliadhomertrans00lewigoog/page/n198/mode/1up",
+            "image": "page-scans/lewis/book-6-page-178.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 269,
+            "url": "https://archive.org/details/iliadhomertrans00lewigoog/page/n289/mode/1up",
+            "image": "page-scans/lewis/book-9-page-269.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 656,
+            "url": "https://archive.org/details/iliadhomertrans00lewigoog/page/n682/mode/1up",
+            "image": "page-scans/lewis/book-21-page-656.webp"
+          }
+        ]
+      }
+    }
+  },
+  "kline": {
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "url": "https://www.poetryintranslation.com/PITBR/Greek/Iliad1.php#:~:text=Goddess%2C%20sing%20me%20the%20anger"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "url": "https://www.poetryintranslation.com/PITBR/Greek/Iliad5.php#:~:text=%E2%80%98Dearest%20Diomedes%2C%20true%20son%20of"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "url": "https://www.poetryintranslation.com/PITBR/Greek/Iliad6.php#:~:text=Like%20the%20generations%20of%20leaves"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "url": "https://www.poetryintranslation.com/PITBR/Greek/Iliad9.php#:~:text=Remain%20here%20and%20fight%20at"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "url": "https://www.poetryintranslation.com/PITBR/Greek/Iliad21.php#:~:text=You%20too%2C%20my%20friend%2C%20must"
+          }
+        ]
+      }
+    }
+  },
+  "heumann": {
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "url": "https://pressbooks.pub/iliad/chapter/book-1/#:~:text=Goddess%2C%20sing%20the%20rage%20of"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "url": "https://pressbooks.pub/iliad/chapter/book-5/#:~:text=Diomedes%2C%20son%20of%20Tydeus%2C%20dear"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "url": "https://pressbooks.pub/iliad/chapter/book-6/#:~:text=The%20generations%20of%20men%20are"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "url": "https://pressbooks.pub/iliad/chapter/book-9/#:~:text=My%20mother%2C%20silver%2Dfooted%20goddess%20Thetis"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "url": "https://pressbooks.pub/iliad/chapter/book-21/#:~:text=So%20you%2C%20too%2C%20will%20die"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -16,6 +16,14 @@ This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-opti
 
 Add them to `reviews.json`, and they show up on the details pages. Put each translator's key in `translations`; one review can cover several. `author` and `note` are optional.
 
+## Page sources
+
+`page_sources.json` says where each passage is printed: the page number, a link that opens the scan at that page, and a screenshot of the page in `page-scans/`. The details pages show the links. The screenshots are kept as proof and aren't shown on the site.
+
+- `books`: scans of the whole book. `volume` is set when there is more than one.
+- `quotedIn`: set when the page is from another work that quotes the passage, not from the book.
+- Web editions have a `url` with no `page` or `image`.
+
 ## Python environment
 
 The scripts use the Anthropic SDK. Set up:

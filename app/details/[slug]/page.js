@@ -8,6 +8,10 @@ export default async function Details(props) {
   const { slug } = params
   const data = await getData(slug)
 
+  const sources = await getSources(slug)
+  // Skip scans that are already in the translator's own links
+  const scans = (sources?.books ?? []).filter((book) => !Object.values(data.links).includes(book.url))
+
   const reviews = await getReviews(slug)
 
   const comparisons = await getComparisons(slug)
@@ -58,6 +62,16 @@ export default async function Details(props) {
               </Link>
             </li>
             ))}
+          {scans.map((book) => (
+            <li key={book.url}>
+              <Link
+                href={book.url}
+                className='underline hover:text-red-900'
+              >
+                {book.volume ? `scan of volume ${book.volume}` : 'scan of the book'}
+              </Link>
+            </li>
+          ))}
           </ul>
         </div>
         <div>
@@ -65,7 +79,7 @@ export default async function Details(props) {
         </div>
       </div>
       <h2 className='text-3xl my-3'>Passages:</h2>
-      <Selector data={data}></Selector>
+      <Selector data={data} sources={sources?.passages}></Selector>
       {reviews.length > 0 && (
         <>
           <h2 className='text-3xl my-3'>Reviews and essays:</h2>
@@ -115,6 +129,12 @@ export default async function Details(props) {
 
 async function getData(slug) {
   const data = fs.readFileSync('translators.json');
+  const jsonData = JSON.parse(data);
+  return jsonData[slug];
+}
+
+async function getSources(slug) {
+  const data = fs.readFileSync('page_sources.json');
   const jsonData = JSON.parse(data);
   return jsonData[slug];
 }
