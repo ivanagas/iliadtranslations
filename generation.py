@@ -26,6 +26,7 @@ PRICES = {
 CACHE_WRITE_MULTIPLIER = 2  # for the one-hour cache
 BATCH_DISCOUNT = 0.5
 BATCH_POLL_SECONDS = 60
+BATCH_SIZE = 100  # small enough to check the cost between batches
 
 
 class IncompleteResponse(Exception):
@@ -70,6 +71,12 @@ def add_arguments(parser):
         "--batch",
         action="store_true",
         help="half price, but results can take up to 24 hours (Claude only)",
+    )
+    parser.add_argument(
+        "--max-cost",
+        type=float,
+        metavar="USD",
+        help="with --batch, don't start a batch expected to pass this total",
     )
     parser.add_argument(
         "--dry-run",
@@ -168,26 +175,22 @@ def generate_now(client, requests):
         yield from pool.map(generate, items[1:])
 
 
-def generate_batch(client, requests, batch_file):
-    """Yield (key, message, error) for each request, once the batch is done.
+def start_batch(client, requests, batch_file):
+    batch = client.messages.batches.create(
+        requests=[
+            {"custom_id": key, "params": request}
+            for key, request in requests.items()
+        ]
+    )
+    # Saved so that an interrupted run picks up the same batch instead of
+    # paying for a new one.
+    save_json(batch_file, {"id": batch.id})
+    print(f"Started batch {batch.id}. If this stops, run it again to resume.")
 
-    The batch's ID is saved so that an interrupted run picks up the same batch
-    instead of paying for a new one.
-    """
-    if os.path.exists(batch_file):
-        batch_id = load_json(batch_file)["id"]
-        print(f"Picking up batch {batch_id} from {batch_file}.")
-    else:
-        batch = client.messages.batches.create(
-            requests=[
-                {"custom_id": key, "params": request}
-                for key, request in requests.items()
-            ]
-        )
-        batch_id = batch.id
-        save_json(batch_file, {"id": batch_id})
-        print(f"Started batch {batch_id}. If this stops, run it again to resume.")
 
+def finish_batch(client, batch_file):
+    """Yield (key, message, error) for each request, once the batch is done."""
+    batch_id = load_json(batch_file)["id"]
     while True:
         batch = client.messages.batches.retrieve(batch_id)
         if batch.processing_status == "ended":
@@ -195,16 +198,85 @@ def generate_batch(client, requests, batch_file):
         print(f"{batch.request_counts.processing} still processing...", flush=True)
         time.sleep(BATCH_POLL_SECONDS)
 
-    # Results come back in any order, so put them back in the order requested.
-    results = {r.custom_id: r.result for r in client.messages.batches.results(batch_id)}
-    order = {key: index for index, key in enumerate(requests)}
-    for key in sorted(results, key=lambda key: order.get(key, len(order))):
-        result = results[key]
+    for response in client.messages.batches.results(batch_id):
+        key, result = response.custom_id, response.result
         if result.type == "succeeded":
             yield key, result.message, None
         else:
             detail = result.error.error.message if result.type == "errored" else ""
             yield key, None, f"{result.type} {detail}".strip()
+    os.remove(batch_file)
+
+
+class Run:
+    """Saves each text as it arrives and adds up what the run used."""
+
+    def __init__(self, model, save):
+        self.model = model
+        self.save = save
+        self.done = []
+        self.failed = []
+        self.costs = []
+        self.input_tokens = self.cached_tokens = self.output_tokens = 0
+
+    def record(self, results, batch=False):
+        for key, message, error in results:
+            if message:
+                # Incomplete responses are paid for too, so count every message.
+                usage = message.usage
+                self.input_tokens += usage.input_tokens
+                self.input_tokens += usage.cache_creation_input_tokens or 0
+                self.cached_tokens += usage.cache_read_input_tokens or 0
+                self.output_tokens += usage.output_tokens
+                self.costs.append(get_cost(self.model, usage, batch))
+                try:
+                    self.save(key, get_text(message))
+                except IncompleteResponse as incomplete:
+                    error = incomplete
+            self.done.append(key)
+            if error:
+                self.failed.append(key)
+                print(f"[{len(self.done)}] {key} FAILED: {error}")
+            else:
+                print(f"[{len(self.done)}] {key}")
+
+    def print_usage(self):
+        summary = (
+            f"{self.input_tokens:,} input, {self.cached_tokens:,} cached input and "
+            f"{self.output_tokens:,} output tokens"
+        )
+        if self.costs and None not in self.costs:
+            summary += f", about ${sum(self.costs):.4f}"
+        print(f"Used {summary}.", flush=True)
+
+
+def run_batches(client, requests, batch_file, progress, max_cost):
+    if os.path.exists(batch_file):
+        print(f"Picking up the batch in {batch_file}.")
+        progress.record(finish_batch(client, batch_file), batch=True)
+        progress.print_usage()
+
+    batch_cost = 0
+    while True:
+        left = [key for key in requests if key not in progress.done]
+        if not left:
+            return
+        spent = sum(progress.costs)
+        if max_cost is not None and spent + batch_cost > max_cost:
+            print(f"Stopped before ${max_cost:.2f}, with {len(left)} left to do.")
+            return
+        first, *rest = left[:BATCH_SIZE]
+        # Requests in a batch run at the same time, so send one ahead of it to
+        # fill the cache. Otherwise each could pay to write the cache itself.
+        progress.record(generate_now(client, {first: requests[first]}))
+        if first in progress.failed:
+            print("Stopped because the request before the batch failed.")
+            return
+        if rest:
+            start_batch(client, {key: requests[key] for key in rest}, batch_file)
+            progress.record(finish_batch(client, batch_file), batch=True)
+        batch_cost = sum(progress.costs) - spent
+        progress.print_usage()
 
 
 def run(prompts, system, args, save, batch_file):
@@ -212,48 +284,23 @@ def run(prompts, system, args, save, batch_file):
 
     Returns the keys that failed.
     """
-    if args.batch and "/" in args.model:
-        sys.exit("--batch only works with Claude models.")
+    if args.batch and args.model not in PRICES:
+        sys.exit("--batch only works with the Claude models in PRICES.")
+    if args.max_cost is not None and not args.batch:
+        sys.exit("--max-cost only works with --batch.")
     client = make_client(args.model)
     requests = {
         key: build_request(args.model, args.effort, system, prompt)
         for key, prompt in prompts.items()
     }
+    progress = Run(args.model, save)
     if args.batch:
-        results = generate_batch(client, requests, batch_file)
+        run_batches(client, requests, batch_file, progress, args.max_cost)
     else:
-        results = generate_now(client, requests)
+        progress.record(generate_now(client, requests))
+        progress.print_usage()
 
-    failed = []
-    costs = []
-    input_tokens = cached_tokens = output_tokens = 0
-    for index, (key, message, error) in enumerate(results, start=1):
-        if message:
-            # Incomplete responses are paid for too, so count every message.
-            usage = message.usage
-            input_tokens += usage.input_tokens + (usage.cache_creation_input_tokens or 0)
-            cached_tokens += usage.cache_read_input_tokens or 0
-            output_tokens += usage.output_tokens
-            costs.append(get_cost(args.model, usage, args.batch))
-            try:
-                save(key, get_text(message))
-            except IncompleteResponse as incomplete:
-                error = incomplete
-        if error:
-            failed.append(key)
-            print(f"[{index}] {key} FAILED: {error}")
-        else:
-            print(f"[{index}] {key}")
-    if args.batch:
-        os.remove(batch_file)
-
-    summary = (
-        f"{input_tokens:,} input, {cached_tokens:,} cached input and "
-        f"{output_tokens:,} output tokens"
-    )
-    if costs and None not in costs:
-        summary += f", about ${sum(costs):.4f}"
-    print(f"Used {summary}.")
+    failed = progress.failed
     if failed:
         print(f"{len(failed)} failed and were not saved: {', '.join(failed)}")
     return failed

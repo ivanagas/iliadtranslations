@@ -108,12 +108,18 @@ def build_prompt(data_a, data_b, passages_block):
 def main():
     parser = argparse.ArgumentParser()
     add_arguments(parser)
+    parser.add_argument(
+        "--skip-new-pairs",
+        action="store_true",
+        help=f"skip pairs where neither translator is in {LIVE_FILE} yet",
+    )
     args = parser.parse_args()
 
     translators = load_json(TRANSLATORS_FILE)
     passages = load_json(PASSAGES_FILE)
     output = load_json(LIVE_FILE)
     check_keys(args.redo, translators)
+    published = {name for key in output for name in key.split("-vs-")}
 
     # Keep comparisons from an earlier run that haven't been moved over yet.
     if os.path.exists(OUTPUT_FILE):
@@ -127,6 +133,8 @@ def main():
         key = f"{a}-vs-{b}"
         redo = args.redo_all or a in args.redo or b in args.redo
         if key in output and not redo:
+            continue
+        if args.skip_new_pairs and not {a, b} & published:
             continue
         passages_block = build_passages_block(
             translators[a].get("quotes", {}),
