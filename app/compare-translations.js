@@ -123,6 +123,8 @@ function SideBySide({ translations, passage, columns, onChange }) {
               )}
             </div>
             <PassageText text={t.quotes[passage]} />
+            {/* No width of its own, so the note can't widen the column */}
+            {t.passageNote && <p className='w-0 min-w-full mt-3 text-sm text-gray-600'>{t.passageNote}</p>}
           </div>
         ))}
       </div>
@@ -172,6 +174,7 @@ function AllTranslations({ translations, passage }) {
             <div className='overflow-x-auto'>
               <PassageText text={t.quotes[passage]} />
             </div>
+            {t.passageNote && <p className='mt-3 text-sm text-gray-600'>{t.passageNote}</p>}
           </li>
         ))}
       </ul>

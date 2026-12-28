@@ -15,7 +15,11 @@ export default async function Home() {
   ))
 
   // The comparison also needs the passages
-  const comparable = translations.map((t) => ({ ...t, quotes: translatorData[t.slug].quotes }))
+  const comparable = translations.map((t) => ({
+    ...t,
+    quotes: translatorData[t.slug].quotes,
+    passageNote: translatorData[t.slug].passageNote,
+  }))
 
   const comparisonData = await getComparisons()
   const comparisonsList = Object.keys(comparisonData)
