@@ -389,6 +389,292 @@
       "Book 21 - Moaning about death": "Come, my friend, die too; why do you cry like that? Patroclos died too, and he was a much better man than you. Don't you see me too, a fine big man? My father is a brave man, my mother is a goddess: yet I too have death and fate fast upon me. The day shall come, morning or evening or midday, when some one shall take my life too in battle, with a thrust of the spear or an arrow from the bow."
     }
   },
+  "hobbes": {
+    "translator": "Thomas Hobbes",
+    "year": 1676,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "meter": "Rhymed quatrains",
+    "odyssey": true,
+    "links": {
+      "online": "https://comparetranslations.com/iliad/hobbes"
+    },
+    "description": "Thomas Hobbes, the philosopher who wrote Leviathan, published his Homer in old age. His Iliad is in rhymed lines of about ten syllables, usually rhyming alternately, with a steady beat. The language is plain and often blunt, though forms such as \"fareth\" and \"'twill\" now sound old. He is willing to compress and recast the Greek. In Book 5, where Athena calls Ares a raging, two-faced menace, Hobbes has her tell Diomedes to \"strike the Blockhead with your Spear in hand.\" The Book 6 comparison of men to leaves gets just two brisk lines. This version suits readers who want a quick, direct story and enjoy seventeenth-century English, or anyone curious about Hobbes himself. Readers who want Homer's fuller detail should choose another.",
+    "quotes": {
+      "Book 1 - Intro": "O Goddess, sing what woe the discontent\nOf Thetis Son brought to the Greeks; what Souls\nOf Heroes down to Erebus it sent,\nLeaving their bodies unto Dogs and Fowls;\nWhilst the two Princes of the Army strove,\nKing Agamemnon and Achilles stout.\nThat so it should be was the will of Jove,",
+      "Book 5 - Athena encourages Diomedes": "Nor Mars nor any of th'Immortals spare\nThat shall advance against you in the field.\nAnd for your safety trust unto my care,\nAnd know you are protected by my Shield.\nBut first to Mars drive up your Horses close,\nAnd strike the Blockhead with your Spear in hand,\nThat fights sometimes for these, sometimes for those,\nAnd with the Trojans now you see him stand,\nAnd yet to help the Greeks he promis'd me\nAnd Juno, but a little while before,\nAnd now amongst the Trojans fighteth he,\nAnd thinks upon his promises no more.",
+      "Book 6 - Leaves": "As with green leaves, so fareth it with men;\nSome fall with wind, others grow in their place.",
+      "Book 9 - Glory or long life": "My Mother Thetis told me has my end,\nThat if I fight 'gainst Troy 'twill be my lot\nTo dye there, but that Fame would me commend.\nBut on the other side assured me,\nThat if 'gainst Ilium I warred not,\nBut back to Phthia went, my Fate would be\nLong time to live, and after be forgot.",
+      "Book 21 - Moaning about death": "But wherefore (friend) should you think much to die?\nPatroclus a much better man is gone.\nYou see how strong and tall a man am I,\nAnd of a noble Father am the Son,\nAnd have a Goddess for my Mother. Yet\nAt morn, or noon, or night, with Shaft or Spear\nI'm sure by one or other to be hit\nAnd lose my life. Why therefore should you fear?"
+    }
+  },
+  "cowper": {
+    "translator": "William Cowper",
+    "year": 1791,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "meter": "Blank verse",
+    "odyssey": true,
+    "links": {
+      "online": "https://www.gutenberg.org/ebooks/16452"
+    },
+    "description": "William Cowper's 1791 Iliad is in blank verse: unrhymed lines of about ten syllables with a regular beat. Cowper, an English poet, presented it as more faithful to Homer than Alexander Pope's rhymed version. The language is old and formal, with Roman names such as Jove and Mars, and contractions like \"rav'ning\" and \"see'st.\" Word order can be hard to follow, especially in the opening lines. His speeches can also be brisk, as in \"Arise. Drive forth. Seek Mars; him only seek.\" He sometimes adds an idea to the Greek. In Book 6, Homer says one generation of men grows while another ceases, but Cowper has a generation meet \"Its destined period,\" bringing in fate. Choose him if you enjoy Milton or want a stately, old-fashioned Iliad.",
+    "quotes": {
+      "Book 1 - Intro": "Achilles sing, O Goddess! Peleus' son;\nHis wrath pernicious, who ten thousand woes\nCaused to Achaia's host, sent many a soul\nIllustrious into Ades premature,\nAnd Heroes gave (so stood the will of Jove)\nTo dogs and to all rav'ning fowls a prey,\nWhen fierce dispute had separated once\nThe noble Chief Achilles from the son\nOf Atreus, Agamemnon, King of men.",
+      "Book 5 - Athena encourages Diomedes": "Tydides! Diomede, my heart's delight!\nFear not this Mars, nor fear thou other pow'r\nImmortal, but be confident in me.\nArise. Drive forth. Seek Mars; him only seek;\nHim hand to hand engage; this fiery Mars\nRespect not aught, base implement of wrong\nAnd mischief, shifting still from side to side.\nHe promised Juno lately and myself\nThat he would fight for Greece, yet now forgets\nHis promise, and gives all his aid to Troy.",
+      "Book 6 - Leaves": "For, as the leaves, such is the race of man.\nThe wind shakes down the leaves, the budding grove\nSoon teems with others, and in spring they grow.\nSo pass mankind. One generation meets\nIts destined period, and a new succeeds.",
+      "Book 9 - Glory or long life": "Me, as my silver-footed mother speaks\nThetis, a twofold consummation waits.\nIf still with battle I encompass Troy,\nI win immortal glory, but all hope\nRenounce of my return. If I return\nTo my beloved country, I renounce\nTh' illustrious meed of glory, but obtain\nSecure and long immunity from death.",
+      "Book 21 - Moaning about death": "Die, therefore, even thou, my friend! What mean\nThy tears unreasonably shed and vain?\nDied not Patroclus, braver far than thou?\nAnd look on me\u2014see'st not to what an height\nMy stature tow'rs, and what a bulk I boast?\nA King begat me, and a Goddess bore.\nWhat then! A death by violence awaits\nMe also, and at morn, or eve, or noon\nI perish, whensoe'er the destin'd spear\nShall reach me, or the arrow from the nerve."
+    }
+  },
+  "buckley": {
+    "translator": "Theodore Alois Buckley",
+    "year": 1851,
+    "tags": [
+      "free",
+      "prose"
+    ],
+    "odyssey": true,
+    "links": {
+      "online": "https://www.gutenberg.org/ebooks/22382"
+    },
+    "description": "Theodore Alois Buckley's 1851 version, published in Bohn's Classical Library, is a prose translation that stays close to the Greek. The language is formal and old-fashioned, with lines such as \"Seest thou not how great I am?\" and Roman names for the gods (Jove for Zeus, Mars for Ares). Sentences often follow the Greek order of ideas, which can make them stiff. Buckley also uses square brackets to show some words supplied for English sense. In the comparison of men to leaves, \"one produces, another ceases [to do so],\" the bracket completes a phrase that the Greek leaves short. Choose this one if you are studying the Greek or want a close account of what it says, and can live without the rhythm of verse. It is also free.",
+    "quotes": {
+      "Book 1 - Intro": "Sing, O goddess, the destructive wrath of Achilles, son of Peleus, which brought countless woes upon the Greeks, and hurled many valiant souls of heroes down to Hades, and made themselves a prey to dogs and to all birds [but the will of Jove was being accomplished], from the time when Atrides, king of men, and noble Achilles, first contending, were disunited.",
+      "Book 5 - Athena encourages Diomedes": "Diomede, son of Tydeus, most dear to my soul, neither fear this Mars at all, nor any other of the immortals; such an auxiliary am I to thee. But come, first direct thy solid-hoofed steeds against Mars, strike him in close combat, nor regard impetuous Mars, this frenzied and unnatural pest, shifter from one to another; who lately haranguing promised me and Juno, that he would fight against the Trojans, and aid the Greeks; but now he mixes with the Trojans, and has forgotten these.",
+      "Book 6 - Leaves": "As is the race of leaves, even such is the race of men. Some leaves the wind sheds upon the ground, but the fructifying wood produces others, and these grow up in the season of spring. Such is the generation of men; one produces, another ceases [to do so].",
+      "Book 9 - Glory or long life": "For my goddess mother, silver-footed Thetis, declares that double destinies lead me on to the end of death. If, on the one hand, remaining here, I wage war around the city of the Trojans, return is lost to me, but my glory will be immortal; but if, on the other hand, I return home to my dear fatherland, my excellent glory is lost, but my life will be lasting, nor will the end of death speedily seize upon me.",
+      "Book 21 - Moaning about death": "But die thou also, my friend; why weepest thou thus? Patroclus likewise died, who was much better than thou. Seest thou not how great I am? both fair and great; and I am from a noble sire, and a goddess mother bore me; but Death and violent Fate will come upon thee and me, whether [it be] morning, evening, or mid-day; whenever any one shall take away my life with a weapon, either wounding me with a spear, or with an arrow from the string."
+    }
+  },
+  "newman": {
+    "translator": "Francis William Newman",
+    "year": 1856,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "meter": "Unrhymed ballad meter",
+    "links": {
+      "online": "https://archive.org/details/iliadhomerfaith00newmgoog"
+    },
+    "description": "Francis William Newman, a classical scholar and brother of John Henry Newman, published this Iliad in 1856. He uses long unrhymed lines with a mostly iambic beat, usually fifteen syllables, split by a visible pause and ending on a light syllable. The diction is deliberately archaic and often odd, with words such as \"ravin,\" \"rieve\" and \"haply.\" Newman stays close to the Greek, keeping epithets like \"single-hoofed horses.\" In Book 5, when Athena calls Ares two-faced, Newman has her say \"Troth! is he a made-up trimming rascal,\" where \"trimming\" means switching sides. Matthew Arnold famously attacked the translation in his lectures On Translating Homer, and Newman replied. Choose it if you are curious about that quarrel or want a strange, old-sounding Homer. For an easy first reading, pick a modern version.",
+    "passageNote": "The gap in the middle of each line is part of Newman's meter. He joined two short ballad lines into one long line: four beats, then three. Read straight across, not down the columns.",
+    "quotes": {
+      "Book 1 - Intro": "Of Peleus' son, Achilles, sing,\u2003\u2003oh goddess, the resentment\nAccursed, which with countless pangs\u2003\u2003Achaia's army wounded,\nAnd forward flung to A\u00efdes\u2003\u2003full many a gallant spirit\nOf heroes, and their very selves\u2003\u2003did toss to dogs that ravin,\nAnd unto every fowl, (for so\u2003\u2003would Jove's device be compass'd);\nFrom that first day when feud arose\u2003\u2003implacable, and parted\nThe son of Atreus, prince of men,\u2003\u2003and Achileus the godlike.",
+      "Book 5 - Athena encourages Diomedes": "O Diomedes, Tydeus' son,\u2003\u2003to my regards most pleasing,\nNeither do thou that Ares fear,\u2003\u2003nor other of the immortals,\nIn fight direct: such force to thee\u2003\u2003my present aid imparteth.\nBut come, and guide on Ares first\u2003\u2003the single-hoofed horses,\nAnd strike him hand to hand, nor feel\u2003\u2003respect for this mad creature,\nImpetuous Ares. Troth! is he\u2003\u2003a made-up trimming rascal:\nWho in discourse, short space ago,\u2003\u2003to me and Juno promis'd\nTo fight against the Tro\u00efans\u2003\u2003and to support the Argives;\nBut now with Troians joineth he,\u2003\u2003and hath his pledge forgotten.",
+      "Book 6 - Leaves": "As leaves upon the trees are born,\u2003\u2003such is the birth of mortals.\nOf leaves one brood before the wind\u2003\u2003on earth is shed; but others\nSoon from the budding forest rise,\u2003\u2003in hour of spring succeeding:\nSo too the courses of mankind\u2003\u2003grow up and fail, successive.",
+      "Book 9 - Glory or long life": "For, Thetis of the silver foot,\u2003\u2003my goddess mother, often\nWarneth me, that by double fates\u2003\u2003I unto death am carried.\nIf, here abiding, round the walls\u2003\u2003of Ilium I combat,\nNo backward voyage waiteth me,\u2003\u2003but deathless is my glory;\nBut if I homeward sail, and reach\u2003\u2003my native land beloved,\nNo noble glory waiteth me,\u2003\u2003but days of life extended\nShall long endure, nor quickly shall\u2003\u2003the end of death o'ertake me.",
+      "Book 21 - Moaning about death": "But come, my friend! die also thou.\u2003\u2003Why thus to wailing yieldest?\nDead also is Patroclus, who\u2003\u2003than thee was greatly better.\nBehold me, what a man am I,\u2003\u2003how comely and majestic!\nMe did a noble sire beget;\u2003\u2003a goddess mother bare me.\nYet even upon me will Death\u2003\u2003and Destiny resistless\nCome in midday or afternoon\u2003\u2003or haply in the morning,\nWhen some one shall from m\u00e9 als\u00f3\u2003\u2003in battle rieve my spirit,\nWhether the spearthrow strike me down,\u2003\u2003or arrow from the bowstring."
+    }
+  },
+  "dart": {
+    "translator": "J. Henry Dart",
+    "year": 1865,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "meter": "Hexameter",
+    "links": {
+      "online": "https://archive.org/details/iliadinenglhexa00homegoog"
+    },
+    "description": "J. Henry Dart's 1865 Iliad is in unrhymed English hexameters, long lines of six beats that imitate Homer's own meter. The rhythm mostly falls in groups of three syllables and moves quickly when read aloud. The language is old-fashioned and formal, with \"thou,\" \"availeth\" and \"thund'ring war-steeds.\" Dart will add words for color or weight. In the opening of Book 1, the bodies left to dogs and birds become \"tombless limbs,\" though the Greek there has no word for \"tombless.\" Speeches are full of exclamations and dashes, so Achilles sounds openly theatrical when he tells a Trojan begging for his life, \"Die then, my friend! with the rest.\" Choose Dart if you want to hear something close to Homer's beat and enjoy Victorian English.",
+    "quotes": {
+      "Book 1 - Intro": "Sing, divine Muse, sing the implacable wrath of Achilleus!\nHeavy with death and with woe to the banded sons of Achaia!\nMany the souls of the mighty, the souls of redoubtable heroes,\nHurried by it prematurely to Hades. The vultures and wild-dogs\nTore their tombless limbs. Yet thus did the will of the Highest\nWork to an end\u2014from the day when strife drove madly asunder,\nAtreus' son, king of men; and the Godlike leader Achilleus.",
+      "Book 5 - Athena encourages Diomedes": "O, true son of thy father, most dear to my soul\u2014Diom\u00e8des!\nDread not \u00c0res' self\u2014nor else of the race of Immortals,\nWhom thou seest in the fight\u2014I am there to assist and defend thee:\nBut on this \u00c0res' self, turn the hoofs of thy thund'ring war-steeds.\nMeet him in closest fight:\u2014care nought for this terrible \u00c0res,\nInsane God as he is:\u2014made for evil\u2014and shifting to all sides.\nLately he gave his word, to myself and to H\u00e8re he gave it,\nHe would the Argives help\u2014and would harass the ranks of the Trojans.\nNow is he all for Troy, and his promise is past and forgotten.",
+      "Book 6 - Leaves": "Such are the races of man as the growth of the leaves of the forest;\nScattered, to-day, by the breeze; while, to-morrow, a fresh generation\nBursts from the swelling spray;\u2014as the spring comes in swift revolution.\nRaces of men, thus they flourish awhile, and then fade into nothing.",
+      "Book 9 - Glory or long life": "I have been warn'd by my mother\u2014the Goddess whose feet are as silver\u2014\nWarn'd of my twofold doom, and alternate Fates that await me.\nIf by the Trojan wall I abide, taking part in the contest,\nHome I return no more; but high honor will ever attend me.\nIf I depart at once, far hence, to the land of my fathers,\nFarewell then to my fame\u2014but long life comes in lieu of my glory;\nLong-protracted life:\u2014death moved far away to a distance.",
+      "Book 21 - Moaning about death": "Die then, my friend! with the rest. What availeth this pitiful wailing?\nEven Patroclus died:\u2014far better and braver than thou art!\u2014\nLook on myself!\u2014Am I not very comely to view, and majestic?\nSprung from a hero-sire: a Goddess-mother has borne me.\nEven for me does the hour of Death, and of Fate unresisted,\nSurely approach\u2014be it morn, be it eve, or the height of the noontide\u2014\nWhen, some unknown foe, will deprive me of life in the combat;\nEither by stroke of spear, or by shaft sent afar from the bowstring."
+    }
+  },
+  "derby": {
+    "translator": "Edward, Earl of Derby",
+    "year": 1864,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "meter": "Blank verse",
+    "links": {
+      "online": "https://www.gutenberg.org/ebooks/6150"
+    },
+    "description": "Edward, Earl of Derby, who served three times as British Prime Minister, published this Iliad in 1864. It is in blank verse: unrhymed lines of about ten syllables with a steady iambic beat. The language is formal and old-fashioned, with words such as \"Thou\" and \"rav'ning,\" and it uses Roman names, so Zeus, Hera and Ares appear as Jove, Juno and Mars. Derby translates with some freedom and often expands on the Greek. In the opening, the dead heroes lie \"Unburied\" on the plain, a detail the Greek lines there do not state. His speeches can be very direct, as when Achilles says, \"Thou too, my friend, must die: why vainly wail?\" Choose this version if you enjoy dignified Victorian verse and want a clear story with a regular rhythm.",
+    "quotes": {
+      "Book 1 - Intro": "Of Peleus' son, Achilles, sing, O Muse,\nThe vengeance, deep and deadly; whence to Greece\nUnnumber'd ills arose; which many a soul\nOf mighty warriors to the viewless shades\nUntimely sent; they on the battle plain\nUnburied lay, a prey to rav'ning dogs,\nAnd carrion birds; but so had Jove decreed,\nFrom that sad day when first in wordy war,\nThe mighty Agamemnon, King of men,\nConfronted stood by Peleus' godlike son.",
+      "Book 5 - Athena encourages Diomedes": "Thou son of Tydeus, dearest to my soul,\nFear now no more with Mars himself to fight,\nNor other God; such aid will I bestow.\nCome then; at him the first direct thy car;\nEncounter with him hand to hand; nor fear\nTo strike this madman, this incarnate curse,\nThis shameless renegade; who late agreed\nWith Juno and with me to combat Troy,\nAnd aid the Grecian cause; who now appears,\nThe Greeks deserting, in the Trojan ranks.",
+      "Book 6 - Leaves": "The race of man is as the race of leaves:\nOf leaves, one generation by the wind\nIs scatter'd on the earth; another soon\nIn spring's luxuriant verdure bursts to light.\nSo with our race; these flourish, those decay.",
+      "Book 9 - Glory or long life": "I by my Goddess-mother have been warn'd,\nThe silver-footed Thetis, that o'er me\nA double chance of destiny impends:\nIf here remaining, round the walls of Troy\nI wage the war, I ne'er shall see my home,\nBut then undying glory shall be mine:\nIf I return, and see my native land,\nMy glory all is gone; but length of life\nShall then be mine, and death be long deferr'd.",
+      "Book 21 - Moaning about death": "Thou too, my friend, must die: why vainly wail?\nDead is Patroclus too, thy better far.\nMe too thou see'st, how stalwart, tall, and fair,\nOf noble sire, and Goddess-mother born:\nYet must I yield to death and stubborn fate,\nWhene'er, at morn, or noon, or eve, the spear\nOr arrow from the bow may reach my life."
+    }
+  },
+  "norgate": {
+    "translator": "T. S. Norgate",
+    "year": 1864,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "meter": "Blank verse",
+    "odyssey": true,
+    "links": {
+      "online": "https://archive.org/details/iliadorachillesw00homeuoft"
+    },
+    "description": "T. S. Norgate's 1864 Iliad is in unrhymed verse, mostly ten or eleven syllables to a line, which he called \"dramatic blank verse.\" Sentences run across line ends, with frequent breaks for dashes and questions, so the speeches sound like stage dialogue. The language is old-fashioned (\"E'en,\" \"Thee\") and can turn blunt and odd: Athena calls Ares \"This raging mad-cap, a born plague,\" and Achilles asks Lycaon why he is \"puling.\" Norgate stays close to the Greek but will expand a hard word. In Book 5, the single adjective alloprosallos becomes \"a shifter / To this side, then to that.\" He also uses accented names (Achill\u00e8s, H\u00ear\u00e8) and unusual capitals. This version suits readers who enjoy Victorian English and want speeches with a theatrical feel.",
+    "quotes": {
+      "Book 1 - Intro": "Goddess! O sing the wrath of P\u00ealeus' son,\nAchill\u00e8s' wrath,\u2014baneful,\u2014that on the Achaians\nBrought countless woes; and sent untimely down\nFull many a chieftain's mighty soul to Had\u00e8s;\nAnd gave their bodies for a prey to dogs,\nAnd to all manner of birds: (but Jove's high will\nWas on achievement) from the time when first\nAtreid\u00e8s, chief of chiefs, and prince Achill\u00e8s\nQuarrelled and were at strife.",
+      "Book 5 - Athena encourages Diomedes": "Diom\u00ead Tydeid\u00e8s,\nWell-pleasing to my soul! O fear not Thou\nThis Ar\u00e8s ever a whit, nor any other\nOf all the deathless gods!\u2014so ready a help\nAm I to Thee. But come, 'gainst Ar\u00e8s first\nDrive now thy firm-hoofed horses: and smite swiftly\nRight hard at hand; and dread not furious Ar\u00e8s,\nThis raging mad-cap, a born plague,\u2014a shifter\nTo this side, then to that: who indeed just now,\nTalking with me and H\u00ear\u00e8, promised us\nTo fight the Trojans and to help the Achaians:\nBut now he joins the Trojan side; and These\nHe has chosen to forget.",
+      "Book 6 - Leaves": "E'en as the race of leaves,\u2014is That of men.\nYea the wind sheds Those leaves indeed to the earth,\nAnd others does the budding wood put forth;\nAnd on they come in early tide of spring:\nSo mankind's generation: this puts forth,\u2014\nAnd That drops off.",
+      "Book 9 - Glory or long life": "And silver-footed Thetis\nMy goddess mother says, how Destinies\nTwofold are bearing me to the term of Death.\nIf would I here indeed remain besieging\nThe Trojans' Town, then home-return for me\nIs Lost,\u2014but undecaying shall be my Glory:\nBut if I home again should rather go\nTo my dear fatherland, then my fair Glory\nIs at an end, but lengthened unto me\nFor long shall be my Life, nor should the term\nOf Death soon overtake me.",
+      "Book 21 - Moaning about death": "Then Die, my dear, Thou also: wherefore puling\nIn such sort art thou? dead is even Patroclus,\nSure better far than thou. Dost thou not see,\nWhat manner of one am I too? comely, and tall;\nAnd of a noble father; and the mother\nThat bare me is a goddess: yet shall Death\nAnd violent Doom sure happen even to me;\nIt may be morn, or noon, or eventide,\nWhen one shall take, yea, my life too in battle;\nHe hitting or with spear, or shaft from string."
+    }
+  },
+  "worsley": {
+    "translator": "Philip Stanhope Worsley & John Conington",
+    "year": 1865,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "meter": "Spenserian stanzas",
+    "odyssey": true,
+    "links": {
+      "online": "https://archive.org/details/iliadhomertrans00conigoog"
+    },
+    "description": "Philip Stanhope Worsley began this verse Iliad, and John Conington, an Oxford professor of Latin, completed it after Worsley's death. It uses the Spenserian stanza: nine rhymed lines, the last one longer than the others. The language is old-fashioned and ornamented, with words such as \"saith,\" \"twain\" and \"nought,\" and the word order often bends to reach a rhyme. The translation is free with the Greek. In Book 5, Athena says Ares has forgotten the Argives, and the English expands this to \"And these are clean forgotten, as dead men out of mind.\" The comparison to dead men is new, and it fills out the long final line. Choose this version if you enjoy Victorian rhymed poetry and care more about its music than close accuracy.",
+    "quotes": {
+      "Book 1 - Intro": "Wrath of Achilleus, son of Peleus, sing,\nO heavenly Muse, which in its fatal sway\nThousands of griefs did on the Achaians bring,\nAnd many a hero-spirit ere his day\nTo Hades hurled, and left their limbs a prey\nTo dogs and fowls of heaven: so the design\nOf Zeus meanwhile was working forth its way:\nSince to fell strife did at the first incline\nAtrides, lord of men, and Peleus' son divine.",
+      "Book 5 - Athena encourages Diomedes": "O son of Tydeus, to my soul right dear,\nNor Ares thou nor any immortal dread!\nTrust in my help, drive on, strike without fear\nThis vague pest, meteor-like, in nought sincere;\nWho did firm troth to me and Hera bind,\nTroy to assail and Argos help, but here\nSides with the Trojans, to their cause is kind,\nAnd these are clean forgotten, as dead men out of mind.",
+      "Book 6 - Leaves": "The generations are,\nAs of the leaves, so also of mankind.\nAs the leaves fall, now withering in the wind,\nAnd others are put forth, and spring descends,\nSuch on the earth the race of men we find;\nEach in his order a set time attends;\nOne generation rises, and another ends.",
+      "Book 9 - Glory or long life": "My mother silver-footed Thetis saith,\nFate can I choose of twain\u2014if here I fight,\nDies my return, my glory knows not death;\nBut homeward if I sail, my glory quite\nDies, but a long time shall I see the light,\nAnd from cold death live many days apart.",
+      "Book 21 - Moaning about death": "Die thou too, friend: why make such moan to die?\nPatroclus, far thy better, he too died.\nSeest thou how strong and beautiful am I,\nMy father among men a name of pride,\nA god my mother, and to gods allied?\nYet Fate and death sit heavy on my head,\nBe it at morn, or noon, or eventide,\nWhen me, e'en me, some warrior shall lay dead,\nBy spear-throw from the hand, or shaft from bowstring sped."
+    }
+  },
+  "cochrane": {
+    "translator": "James Inglis Cochrane",
+    "year": 1867,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "meter": "Hexameter",
+    "links": {
+      "online": "https://archive.org/details/homersiliadtrin00homegoog"
+    },
+    "description": "James Inglis Cochrane's 1867 Iliad is in long, unrhymed lines that follow the six-beat pattern of Homer's Greek, with a falling rhythm you can hear in \"Sing, O heavenly goddess, the wrath of Peleides Achilles.\" The language is old-fashioned and ornate, with inverted word order and clipped forms such as \"E'en\" and \"long'd.\" Cochrane translates freely and is willing to expand. In the famous comparison of men to leaves, the Greek says the flourishing forest grows new ones in spring. Cochrane brings in \"juices\" that Spring \"to maturity nurses,\" adding the image of rising sap. Speeches can be lively, as when Achilles boasts, \"how mighty in bulk, how finely proportion'd!\" Choose this version if you enjoy Victorian verse and want a sense of Homer's long line. Readers wanting plain modern English should look elsewhere.",
+    "quotes": {
+      "Book 1 - Intro": "Sing, O heavenly goddess, the wrath of Peleides Achilles,\nRuinous wrath, whence numberless woes came down on Achaia,\nMany a valiant soul of her sons untimely dismissing,\nSending to Hades; their mangl'd bodies a prey to the vultures\nLeft, and the dogs:\u2014but the counsels of Zeus meanwhile were evolving\u2014\nE'en from the time, when contention arising 'tween King Agamemnon,\nRuler of heroes, and godlike Achilles, they stood disunited.",
+      "Book 5 - Athena encourages Diomedes": "Diomede, offspring of Tydeus, of all most dear to my bosom,\nFear not the great, man-slaughtering Ares, nor other Immortal,\nSuch sure aid I myself will to thee as auxiliary render.\nCome, now foremost thy firm-hoof'd coursers direct against Ares,\nStrike him in close-hand combat, regard not the furious madman,\nFool, now one side taking, and now, without reason, another:\nOnly a short time since to myself and to Hera who promised\nAid to the Dana\u00e4d forces to render, and fight 'gainst the Trojans:\nNow, with the Trojans he joins, and the Dana\u00e4d host has forgotten.",
+      "Book 6 - Leaves": "E'en as the leaves of the trees, so also is man's generation:\nSome leaves fall to the ground, by the wind shed, others the juices\nBring in succession, which Spring to maturity nurses in season.\nSo with the races of men, one cometh, another departeth.",
+      "Book 9 - Glory or long life": "Me, as my mother declares, fair Thetis, the silvery-footed,\nDestinies double await and allure me along on their circuit.\nIf, on the one hand, here I remain, war waging in Troia,\nHome I return no more, but my glory remaineth immortal;\nAy, but again, if I homewards return to the land of my fathers,\nLost is the glory I so much long'd to exhibit, but lasting\nThen will my life prove; death which we fear will not swiftly o'ertake me.",
+      "Book 21 - Moaning about death": "Die then surely thou shalt, good friend: why tears art thou shedding?\nDied not Men\u0153tios' brave son too, who was more than thy equal?\nLook at myself, how mighty in bulk, how finely proportion'd!\nNoble my much-loved sire was by birth, and a goddess my mother:\nDeath notwithstanding, and fate's dread doom upon me as on thee wait,\nWhether it chance in the morning, or evening, or haply at noontide:\nSome man me will deprive of my life one day with his weapon,\nSmiting me either at hand with a spear, or from far with an arrow."
+    }
+  },
+  "merivale": {
+    "translator": "Charles Merivale",
+    "year": 1869,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "meter": "Rhymed couplets",
+    "links": {
+      "online": "https://archive.org/details/homersiliadineng00home"
+    },
+    "description": "Charles Merivale, a historian of Rome who became Dean of Ely in 1869, published this Iliad that same year in long rhymed lines, most with about seven beats, grouped in pairs or threes. The rhythm is steady and songlike. His language is old-fashioned and decorated, with phrases such as \"the rede of Jove\" and \"nor recks his plighted hand,\" and he uses Roman names like Mars and Juno for the Greek gods. He also translates freely. In Book 9, where Achilles weighs going home, Merivale has him say \"If to home and country discreetly I return.\" The word \"discreetly\" has no match in the Greek, and it colors the choice as a cautious one. Pick this version if you enjoy Victorian rhyme and can handle some antique vocabulary.",
+    "quotes": {
+      "Book 1 - Intro": "Pele\u00efades Achilles his anger, Goddess, sing;\nFell anger, fated on the Greeks ten thousand woes to bring;\nWhich forth to Hades hurried full many valiant souls\nOf heroes, but themselves she gave to dogs and carrion fowls\nOf every wing for ravin: so wrought the rede of Jove,\nSince first contentious disaccord the chiefs asunder rove,\nThen when Atrides, king of men, with great Achilles strove.",
+      "Book 5 - Athena encourages Diomedes": "Now, dearest to my heart!\nBrave son of Tydeus, Diomede, play now the bolder part!\nThis Mars dread thou no longer, nor other Power above;\nSuch force will I impart to thee, such charm auxiliar prove!\nThen on, and Mars assail thou, this Mars, all else before:\nStrike hand to hand this valiant God that rageth evermore.\nNor thou this made-up mischief regard, this cozener vile;\nWho with myself and Juno swore, and covenant made erewhile,\nFor Troy to fight no longer, but now for Greece to stand;\nYet with the Trojans joins in arms, nor recks his plighted hand!",
+      "Book 6 - Leaves": "Such as the races of the leaves the races are of men.\nLeaves some by winds are scatter'd, and strown along the glades;\nOthers the budding greenwood bears, and Spring renews her shades;\nAnd so of mortal men one race blooms, and another fades.",
+      "Book 9 - Glory or long life": "For thus my mother warns me:\u2014'Two diverse fates attend,'\u2014\nSo warns my mother silver-shod,\u2014'and bear thee to thine end.'\nIf constant here I tarry, and fight my battles through,\nReturn shall be forbidden quite, but endless fame accrue:\nBut if to home and country discreetly I return,\nScant fame for me the Greeks among,\nBut life forsooth shall then be long, and death a distant bourn.",
+      "Book 21 - Moaning about death": "Die thou, my friend, too!\u2014wherefore thus grudgingly complain?\nLo! he,\u2014far better man than thou,\u2014Patroclus' self lies slain.\nSee me!\u2014how gay and gallant,\u2014how tall a man and fair;\nAnd mine a sire of worth and birth,\u2014and me a Goddess bare!\nYet death impends o'er me too;\u2014me too shall Fate lay low,\nAt morn or eve, or midday hour;\u2014whene'er the appointed foe\nShall reach me, be it with javelin hurl'd, or arrow from the bow."
+    }
+  },
+  "bryant": {
+    "translator": "William Cullen Bryant",
+    "year": 1870,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "meter": "Blank verse",
+    "odyssey": true,
+    "links": {
+      "online": "https://archive.org/details/iliadofhomertran01homeuoft"
+    },
+    "description": "William Cullen Bryant, an American poet and newspaper editor, translated the Iliad into blank verse: unrhymed lines of about ten syllables with a steady beat. Sentences often run past the line ends, so it reads best in long stretches. The language is formal and dated (\"Shouldst thou,\" \"nought\"), though the words themselves are mostly plain. Bryant uses Roman names for the gods, so Zeus appears as Jove, Ares as Mars and Hera as Juno. He sometimes adds a detail to make an image clearer. In Book 6, \"The winds strew one year's leaves\" brings in a year that the Greek line does not mention, which makes the turnover of generations explicit. Choose this version if you like traditional English verse and want a dignified, easy-to-follow story.",
+    "quotes": {
+      "Book 1 - Intro": "O Goddess! sing the wrath of Peleus' son,\nAchilles; sing the deadly wrath that brought\nWoes numberless upon the Greeks, and swept\nTo Hades many a valiant soul, and gave\nTheir limbs a prey to dogs and birds of air,\u2014\nFor so had Jove appointed,\u2014from the time\nWhen the two chiefs, Atrides, king of men,\nAnd great Achilles, parted first as foes.",
+      "Book 5 - Athena encourages Diomedes": "Tydides Diomed, most dear of men,\nNay, fear thou nothing from this Mars, nor yet\nFrom any other of the gods; for I\nWill be thy sure defence. First urge thy course\nFull against Mars, with thy firm-footed steeds.\nEngage him hand to hand; respect him not,\u2014\nThe fiery, frantic Mars, the unnatural plague\nOf man, the fickle god, who promised me\nAnd Juno, lately, to take part with us\nAgainst the Trojans and befriend the Greeks.\nNow he forgets, and joins the sons of Troy.",
+      "Book 6 - Leaves": "Like the race of leaves\nIs that of humankind. Upon the ground\nThe winds strew one year's leaves; the sprouting grove\nPuts forth another brood, that shoot and grow\nIn the spring season. So it is with man:\nOne generation grows while one decays.",
+      "Book 9 - Glory or long life": "My mother said to me\u2014\nThe goddess, silver-footed Thetis, said\u2014\nA twofold fate conducts me to my death;\u2014\nIf I remain to fight beneath the walls\nOf Ilium, my return will be cut off,\nBut deathless my renown; if I return\nTo the dear land in which my fathers dwell,\nMy glory will be nought, but long my life,\nAnd late will come to me the stroke of death.",
+      "Book 21 - Moaning about death": "Die thou, then; and why\nShouldst thou, my friend, lament? Patroclus died,\nAnd greatly he excelled thee. Seest thou not\nHow eminent in stature and in form\nAm I, whom to a prince renowned for worth\nA goddess mother bore; yet will there come\nTo me a violent death at morn, at eve,\nOr at the midday hour, whenever he\nWhose weapon is to take my life shall cast\nThe spear or send an arrow from the string."
+    }
+  },
+  "lang": {
+    "translator": "Andrew Lang, Walter Leaf & Ernest Myers",
+    "year": 1883,
+    "tags": [
+      "free",
+      "prose"
+    ],
+    "odyssey": true,
+    "links": {
+      "online": "https://archive.org/details/iliadofhomerdone00homeuoft"
+    },
+    "description": "This 1883 prose version is by Andrew Lang, a Scottish man of letters, Walter Leaf, a classical scholar, and Ernest Myers, a poet and translator. It reads in long, formal sentences with deliberately old diction close to that of the King James Bible. You will meet \"thou\" and verbs such as \"telleth\" and \"consorteth.\" The translators often stay near the Greek wording. In Book 5, Athena tells Diomedes to guide his \"whole-hooved horses\" at Ares, keeping a Homeric description that sounds odd in English. The style can be lovely, as in Book 6: \"Even as are the generations of leaves such are those likewise of men.\" Choose it if you want a free, close prose Iliad and enjoy old-fashioned English. Skip it if you want quick, modern reading.",
+    "quotes": {
+      "Book 1 - Intro": "Sing, goddess, the wrath of Achilles Peleus' son, the ruinous wrath that brought on the Achaians woes innumerable, and hurled down into Hades many strong souls of heroes, and gave their bodies to be a prey to dogs and all winged fowls; and so the counsel of Zeus wrought out its accomplishment from the day when first strife parted Atreides king of men and noble Achilles.",
+      "Book 5 - Athena encourages Diomedes": "Diomedes son of Tydeus, thou joy of mine heart, fear thou, for that, neither Ares nor any other of the immortals; so great a helper am I to thee. Go to now, at Ares first guide thou thy whole-hooved horses, and smite him hand to hand, nor have any awe of impetuous Ares, raving here, a curse incarnate, the renegade that of late in converse with me and Hera pledged him to fight against the Trojans and give succour to the Argives, but now consorteth with the Trojans and hath forgotten these.",
+      "Book 6 - Leaves": "Even as are the generations of leaves such are those likewise of men; the leaves that be the wind scattereth on the earth, and the forest buddeth and putteth forth more again, when the season of spring is at hand; so of the generations of men one springeth and another passeth away.",
+      "Book 9 - Glory or long life": "For thus my goddess mother telleth me, Thetis the silver-footed, that twain fates are bearing me to the issue of death. If I abide here and besiege the Trojans' city, then my returning home is taken from me, but my fame shall be imperishable; but if I go home to my dear native land, my high fame is taken from me, but my life shall endure long while, neither shall the issue of death soon reach me.",
+      "Book 21 - Moaning about death": "Ay, friend, thou too must die: why thus lamentest thou? Patroklos too is dead, who was better far than thou. Seest thou not also what manner of man am I for might and goodliness? and a good man was my father, and a goddess mother bare me. Yet over me too hang death and forceful fate. There cometh morn or eve or some noonday when my life too some man shall take in battle, whether with spear he smite or arrow from the string."
+    }
+  },
+  "way": {
+    "translator": "Arthur S. Way",
+    "year": 1886,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "meter": "Rhymed couplets",
+    "odyssey": true,
+    "links": {
+      "online": "https://archive.org/details/iliadhomer01home"
+    },
+    "description": "Arthur S. Way, an English classicist who was headmaster of Wesley College in Melbourne, published this verse Iliad in the 1880s. It uses long rhyming lines, usually of six strong beats, with a rolling, song-like rhythm. Rhymes come in pairs and sometimes threes. The language is old-fashioned and highly decorated, even by everyday Victorian standards: \"Yea,\" \"thou,\" \"Peleus-begotten,\" \"Doth the woodland bourgeon and bloom.\" Way will expand the Greek to suit his form. In Book 9, Achilles speaks of going home \"to Phthia's strand.\" The Greek there says only his dear native land, and the added phrase gives Way a rhyme for \"land\" and \"stand.\" Choose this version if you enjoy Victorian narrative poetry and like reading aloud. For plain modern English, look elsewhere.",
+    "quotes": {
+      "Book 1 - Intro": "The wrath of Achilles the Peleus-begotten, O Song-queen, sing,\nFell wrath, that dealt the Achaians woes past numbering;\nYea, many a valiant spirit to Hades' halls did it send,\nSpirits of heroes, and cast their bodies to dogs to rend,\nAnd to fowls of ravin,\u2014yet aye Zeus' will wrought on to its end\nEven from the hour when first that feud of the mighty began,\nOf Atreides, King of Men, and Achilles the godlike man.",
+      "Book 5 - Athena encourages Diomedes": "Diomedes, thou joy of mine heart, O Tydeus' hero-son,\nFear thou not Ar\u00eas for this;\u2014I say unto thee, fear none\nOf the Deathless, so present a helper am I unto thee in thy need.\nCome then, against Ar\u00eas the first thy battle-tramplers speed.\nClose with him, smite him, the wild-heart, and be not at all dismayed\nFor the mad fiend Ar\u00eas, the curse from his birth, the renegade,\nWho but yesterday spake unto me and to H\u00ear\u00ea, and pledged him to aid\nThe Argive host, and withal to strive against Troy in the war:\nBut now he consorteth with Trojans; forgotten the Argives are.",
+      "Book 6 - Leaves": "Even as the frail generations of leaves be the lives of men.\nThese leaves on the earth by the wind be scattered: with those again\nDoth the woodland bourgeon and bloom, when stirreth the spring in the spray:\nSo this generation of men springeth up, that passeth away.",
+      "Book 9 - Glory or long life": "For my mother the Goddess Thetis the silver-footed saith\nThat of twofold fates am I onward thrust to the bourne of death.\nIf here I abide and battle to win the Trojans' town,\nLost is mine home-return, but unfading is my renown.\nBut and if to mine own dear country I hie me, to Phthia's strand,\nLost is my fair renown, but my days shall be long in the land,\nAnd it shall not be soon that my feet at the goal of death shall stand.",
+      "Book 21 - Moaning about death": "Nay, die thou too, my friend: what boots it to make this moan?\nFar nobler than thou was Patroclus\u2014he could not choose but die.\nSeest thou not how goodly and fair and tall am I?\nA princely father begat me, a Goddess mother bore:\nYet my death and the overmastering doom are hard by the door.\nIt shall hap in the dawn or the eventide, or the noon of the day,\nThat some one shall take my life, even mine, in the midst of the fray:\nWith the cast of a spear, or a shaft fleeing far from the string, shall he slay."
+    }
+  },
+  "purves": {
+    "translator": "John Purves",
+    "year": 1891,
+    "tags": [
+      "free",
+      "prose"
+    ],
+    "links": {
+      "online": "https://archive.org/details/iliadhomertrans00abbogoog"
+    },
+    "description": "John Purves's 1891 translation is in prose, with long sentences that move clause by clause and often fall into a steady rhythm. The English is old-fashioned and fairly ornate. Athena calls Diomedes \"man after mine own heart,\" and Achilles speaks of death by \"casten spear or arrow from the string.\" Purves can also be blunt and forceful: Ares is \"a monster insane, an evil absolute, a waverer to and fro\". In Book 21, Achilles addresses his doomed captive Lycaon with the Greek word philos, \"friend,\" but Purves writes \"Man, die thou also; why dost thou weep and whine?\" This makes Achilles sound colder and more scornful. Choose this version if you want to read the Iliad as a continuous story and enjoy English that recalls the King James Bible. Readers wanting modern speech should look elsewhere.",
+    "quotes": {
+      "Book 1 - Intro": "Sing, O goddess, the fatal wrath of Peleus' son Achilles, which brought ten thousand troubles on the Ach\u00e6ans, and sent to Hades many valiant souls of heroes, and made themselves a prey to dogs and every fowl\u2014such was the will of Zeus\u2014after that day when first Atrides, king of men, and divine Achilles, quarrelled and were parted.",
+      "Book 5 - Athena encourages Diomedes": "Diomedes, son of Tydeus, man after mine own heart, fear thou not Ares, nor any of the immortals, for I am with thee. Come, drive thy whole-hooved horses against Ares first, and strike him, hand to hand, and pay not deference to impetuous Ares, a monster insane, an evil absolute, a waverer to and fro; two days agone he spoke to me and Hera to fight with the Trojans, and made as though he would support the Argives; but now he follows with the Trojans and forgets the others.",
+      "Book 6 - Leaves": "The race of man is as the race of leaves; the wind scatters the leaves upon the ground, but the spring returns, and the budding wood brings forth anew; so does one generation wax and another wane.",
+      "Book 9 - Glory or long life": "And the goddess, my mother, Thetis of the silver sandal, tells me that the fates are twofold, which lead me the way to final death. If I abide here, and fight about the city of the Trojans, then I return no more, but my glory shall be eternal; and if I go home to the dear land of my fathers, glory I have not, but I shall live to length of days.",
+      "Book 21 - Moaning about death": "Man, die thou also; why dost thou weep and whine? Is not Patroclus dead, thy far superior? Behold me; I myself am tall and goodly; a prince begat me, and a goddess bare me; but over me also impend death and violent fate,\u2014at morn or eve or in middle-noon\u2014and some one in the battle will take my life, with casten spear or arrow from the string."
+    }
+  },
   "graves": {
     "translator": "Robert Graves",
     "year": 1959,
@@ -407,5 +693,291 @@
       "Book 9 - Glory or long life": "My goddess-mother, Thetis the Silver-Footed, prophesied as follows:\n\n\"Twin fates dispute your death, heroic son,\nOf which two fates you must, perforce, choose one:\nEither to stand fast on the Trojan shore\nUntil you die, renowned for evermore,\nOr to retreat and from your Phthian town\nRule long, nor hope for any high renown.\"",
       "Book 21 - Moaning about death": "Yes, friend, including you. Why bemoan your lot? Patroclus, a far better fighter, is dead, too. And look at me! Did you ever see so strong or so handsome a man? Yet, though my father was a hero, and my mother a goddess, immediate death threatens me. Some day soon\u2014whether it will be morning, noon, or nightfall, and whether by spear or arrow, nobody can foretell\u2014I am doomed to fall in battle."
     }
+  },
+  "kline": {
+    "translator": "A. S. Kline",
+    "year": 2009,
+    "tags": [
+      "free",
+      "prose"
+    ],
+    "links": {
+      "online": "https://www.poetryintranslation.com/klineasiliad.php"
+    },
+    "odyssey": true,
+    "description": "A. S. Kline's 2009 translation is in prose and free to read on his website, Poetry in Translation. The English is mostly clear and modern, with some older, formal phrasing such as \"spoil for dogs and carrion birds\" and \"Be not in awe of Ares.\" Sentences tend to move in short clauses that are easy to follow, even in speeches. Kline will adjust an image to make its sense plain. In Book 6, where the Greek contrasts some leaves with others, he writes that \"one year's leaves are scattered on the ground,\" which makes the passing of generations easy to picture. In Book 21, Achilles' words stay blunt: \"You too, my friend, must die.\" This version suits first-time readers and students who want to follow the story without paying for a book.",
+    "quotes": {
+      "Book 1 - Intro": "Goddess, sing me the anger, of Achilles, Peleus\u2019 son, that fatal anger that brought countless sorrows on the Greeks, and sent many valiant souls of warriors down to Hades, leaving their bodies as spoil for dogs and carrion birds: for thus was the will of Zeus brought to fulfilment. Sing of it from the moment when Agamemnon, Atreus\u2019 son, that king of men, parted in wrath from noble Achilles.",
+      "Book 5 - Athena encourages Diomedes": "\u2018Dearest Diomedes, true son of Tydeus,\u2019 bright-eyed Athene replied, \u2018have no fear of Ares now or any of the immortals, and I will be here beside you to defend you. Drive your swift steeds towards him, and strike him at close range. Be not in awe of Ares raging in his fury, treacherous plague that he is, who promised Hera and I just now he would aid the Greeks against the Trojans, but now forgets what he swore and fights for Troy.\u2019",
+      "Book 6 - Leaves": "Like the generations of leaves are those of men. The wind blows and one year\u2019s leaves are scattered on the ground, but the trees bud and fresh leaves open when spring comes again. So a generation of men is born as another passes away.",
+      "Book 9 - Glory or long life": "Remain here and fight at the siege of Troy, forgo all home-coming, yet win endless renown; or sail home to my native land, lose fame and glory, but live a long life, and be spared an early end.",
+      "Book 21 - Moaning about death": "You too, my friend, must die: why so sad? Patroclus, a far better man, has died. Or look at me, how big and fine I am, my father\u2019s a great man, and a goddess bore me, yet death and remorseless fate await me too"
+    }
+  },
+  "macpherson": {
+    "translator": "James Macpherson",
+    "year": 1773,
+    "tags": [
+      "free",
+      "prose"
+    ],
+    "links": {
+      "amazon": "https://www.amazon.com/dp/1379855292",
+      "online": "https://archive.org/details/bim_eighteenth-century_the-iliad-of-homer-tran_homer_1773_1"
+    },
+    "description": "James Macpherson, the Scot famous for his Ossian poems, published this prose Iliad in 1773. It moves in short, chant-like phrases, often split by colons or a comma and dash: \"Some the wind strews on earth, as they fade:\" The language is formal and old-fashioned, with Jove for Zeus and words such as \"shew\" and \"o\u2019er.\" Macpherson freely adds color. In Book 9, where Achilles speaks of the death that would reach him late if he went home, the English has \"the cloud of death,\" an image absent from the Greek. A cloud returns in Book 21: \"Fate closes her cloud o\u2019er my head.\" Choose this version if you enjoy eighteenth-century style or want to hear Homer sounding like Ossian. For close accuracy, pick another.",
+    "quotes": {
+      "Book 1 - Intro": "The wrath of the son of Peleus,\u2014O goddess of song, unfold! The deadly wrath of Achilles: To Greece the source of many woes! Which peopled the regions of death,\u2014with shades of heroes untimely slain: While pale they lay along the shore: Torn by beasts and birds of prey: But such was the will of Jove! Begin the verse, from the source of rage,\u2014between Achilles and the sovereign of men.",
+      "Book 5 - Athena encourages Diomedes": "Son of Tydeus, Diomedes, most beloved by my soul. Nor dread, in ought, this furious Mars\u2014nor any of the gods in arms;\u2014such to thee is the aid, which I bring. Hasten then, ascend thy car. Drive thy fleet steeds on the god. Push, hand to hand, to him the spear: Nor dread, in ought, impetuous Mars: That furious power,\u2014that public ill,\u2014the most inconstant of gods. To me, of late, he pledged his faith: His promise to Juno he gave; that he would urge the battle on Troy: And aid the sons of Argos in arms: But now, with the Trojans he herds,\u2014forgetful of his promise and faith.",
+      "Book 6 - Leaves": "As the frail successions of leaves,\u2014such is the race of men:\u2014Some the wind strews on earth, as they fade: Some spring, o\u2019er the lofty woods, and shew their green heads, in the vernal year. Such the generations of men!\u2014This rises and that declines.",
+      "Book 9 - Glory or long life": "That here if I remain at Troy,\u2014waking battle around her walls: My return shall be lost to my land,\u2014but that my fame shall for ever live. But should I, in my ships return,\u2014to the loved shore of my native land: That renown shall be lost to my name: But far shall my life extend in years:\u2014That late the cloud of death shall descend,\u2014to hide me from the world.",
+      "Book 21 - Moaning about death": "Die Thou also, my friend! Why lamentest thou thus in vain! Fallen is the mighty Patroclus: A greater far than thee lies slain. Me survey. Roll o\u2019er me thine eyes: Yet great as I am,\u2014though mighty in battle and graceful in form: Though sprung from a hero divine: Though of an awful goddess born: Yet near me is destructive death. Fate closes her cloud o\u2019er my head."
+    }
+  },
+  "simcox": {
+    "translator": "Edwin W. Simcox",
+    "year": 1865,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "links": {
+      "online": "https://archive.org/details/cu31924026468482"
+    },
+    "meter": "Hexameter",
+    "description": "Edwin W. Simcox's 1865 Iliad is in verse, using long lines of about six beats that echo Homer's hexameter. The rhythm usually falls and rolls forward, as in \"Such are the races of men, one blooms and another doth wither.\" The English is formal and old-fashioned, with \"thou,\" \"Wherefore\" and \"\u2019gainst,\" and the word order is often inverted. Names stay Greek, including Zeus and Her\u00e9. In the passages here, Simcox often follows the Greek line by line but fills out phrases. In Book 9, Achilles' reference to the end that is death becomes \"the death which is common to mortals,\" an explanation that completes the long line. This version suits readers who want to hear something of Homer's meter and don't mind Victorian phrasing.",
+    "quotes": {
+      "Book 1 - Intro": "Sing, O Muse, the wrath of Pele\u00efd\u00eban Achilleus;\nBaleful cause of a myriad woes to the sons of Achaia;\nFull many valiant souls did it send, prematurely, to Hades,\nOf heroes, whose bodies became a prey to the wild dogs,\nAnd all the birds of the air\u2014(but the counsel of Zeus was accomplished)\u2014\nWhen division arose \u2019twixt him, that chief, and the king Agamemnon,\nAnd, in contention, Atreides vied with the noble Achilleus.",
+      "Book 5 - Athena encourages Diomedes": "O son of Tudeus, by my mind greatly beloved,\nFear thou Ares no more, nor fear the other immortals;\nSuch shall be the mighty aid which I will afford thee.\nSwift \u2019gainst Ares himself urge on thy round-footed horses,\nStrike him hand to hand, nor fear the impetuous war-god,\nMad, the creator of ills, now fighting for one, now another;\nWho long since did promise make to me and to Her\u00e9\n\u2019Gainst the Trojans to war, and give his aid to Achaia;\nAnd yet now for Troy he wars, and the Greeks has forgotten.",
+      "Book 6 - Leaves": "Since generations of men are like those of the leaves of the forest.\nLeaves by the blast on earth are strewn, but swiftly the wild wood\nVerdant grows again when arrives the hour of the spring time;\nSuch are the races of men, one blooms and another doth wither.",
+      "Book 9 - Glory or long life": "If I here remain to war round the town of the Trojans,\nI shall return no more, but shall be immortal in glory;\nBut if home I return to the much-loved land of my country,\nI shall this good glory lack, but my days will be many,\nNor shall I speedily come to the death which is common to mortals.",
+      "Book 21 - Moaning about death": "Wherefore, my friend, do thou, too, die; why in vain dost thou sorrow?\nDead is Patroclos, a man far better than thou art.\nSee\u2019st thou not what a hero am I, both beauteous and mighty,\nSprung from a noble sire, and who have for my mother a goddess?\nBut even upon me shall death and destiny\u2019s fierce doom\nFall in the morn, the middle day, or else in the evening."
+    }
+  },
+  "herschel": {
+    "translator": "John F. W. Herschel",
+    "year": 1866,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "links": {
+      "amazon": "https://www.amazon.com/dp/0484175858",
+      "online": "https://archive.org/details/india.history.resource.74191"
+    },
+    "meter": "Hexameter",
+    "description": "John F. W. Herschel, the Victorian astronomer, published this verse Iliad in 1866. He writes in English hexameter, long unrhymed lines with about six beats that echo the length of Homer's own. The rhythm is steady and easy to hear: \"Leaves on the earth by winds are strown, yet others succeed them.\" His diction is formal and old-fashioned, with words such as \"corses,\" \"strown\" and \"Thou,\" and he likes added description. In Book 21, Achilles asks the pleading Lycaon why he laments, and Herschel turns this into \"What need these tears, this unmanly Grief?\" The judgment \"unmanly\" is his addition to the Greek. Choose this version if you enjoy nineteenth-century poetry and want a rolling long line more than close, plain accuracy.",
+    "quotes": {
+      "Book 1 - Intro": "Sing, celestial Muse! the destroying wrath of Achilles,\nPeleus\u2019 son: which myriad mischiefs heaped on the Grecians,\nMany a valiant hero\u2019s soul dismissing to Hades;\nFlinging their corses abroad for a prey to dogs and to vultures,\nAnd to each bird of the air. Thus Jove\u2019s high will was accomplished.\nEv\u2019n from that fateful hour when, opposed in angry contention,\nStood forth Atreides, King of men, and godlike Achilles.",
+      "Book 5 - Athena encourages Diomedes": "First in my dear regard and protection, brave Diomedes!\nDread not this Ares, dire as he is, Fear none of th\u2019 immortals,\nHere while Pallas beside thee stands to strengthen and aid thee.\nUrge thou at once upon Ares thy prancing steeds, and attack him,\nClosing upon him, hand to hand. Respect not his Godhead,\nHim\u2014the outrageous,\u2014faithless ally\u2014promoter of mischief.\nDid he not promise myself and Hera to fight in our quarrel,\nAid to bring to our Argive friends, and war to the Trojans?\nNow to the winds such oaths he casts, and combats against us.",
+      "Book 6 - Leaves": "Man\u2019s generations flourish and fall, like the leaves of the forest.\nLeaves on the earth by winds are strown, yet others succeed them,\nEver renewed with returning spring. So fares it with mortals:\nOne generation decays and its place is filled by another.",
+      "Book 9 - Glory or long life": "Here if, remaining, I wage persisting war against Ilion,\nLost is the hope of return, but immortal glory awaits me.\nBut if I quit these wars and back return to my country,\nGlory and fame I resign; and, instead, my days shall be lengthened\nOnward, far into time, and death be slow in approaching.",
+      "Book 21 - Moaning about death": "Thou too, my friend, must die! What need these tears, this unmanly\nGrief? Patroclus died, far braver and better than thou art.\nLook on myself! how great, how strong, how exulting in beauty!\nSprung from a royal sire and brave\u2014my mother a Goddess!\nI too, alike with thyself, stern fate and death must encounter"
+    }
+  },
+  "cayley": {
+    "translator": "C. B. Cayley",
+    "year": 1877,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "links": {
+      "amazon": "https://www.amazon.com/dp/B003EEMSW2",
+      "online": "https://archive.org/details/homeriliad00homerich"
+    },
+    "meter": "Hexameter",
+    "description": "C. B. Cayley's 1877 Iliad is in English hexameters, long lines of six beats that follow Homer's own meter. The rhythm can be bumpy, and you may need to read some lines aloud to find the stresses. The language is old-fashioned and ornate, with words like \"puissant\" and \"nathless,\" and Zeus appears under his Roman name, Jove. Word order often bends to fit the line: \"Muse, of Pelid\u00e9an Achilles sing the resentment.\" Cayley also coins unusual phrases for Greek descriptions. In Book 5, when Athena calls Ares a turncoat (one who goes over from one side to another), Cayley has \"this sider on all sides.\" Choose this version if you want a feel for Homer's meter and enjoy strange, inventive English. For an easy first read, pick a plainer one.",
+    "quotes": {
+      "Book 1 - Intro": "Muse, of Pelid\u00e9an Achilles sing the resentment\nRuinous, who brought down many thousand griefs on Achaians,\nAnd untimely banish\u2019d many souls to the mansion of Hades\nOf warriors puissant, them making a booty for hounds and\nAll manner of prey-birds, wherein Jove\u2019s will was accomplish\u2019d\nFrom that time forward, when first was in enmity parted\nAtrides, king of hosts, from Jove-exampling Achilles.",
+      "Book 5 - Athena encourages Diomedes": "Tydidan Diomed, my soul\u2019s best pleaser of all men,\nFear Ares not a whit, nor among the remaining immortals\nFear any, while Pallas with so strong an aid thee upholdeth,\nBut lash against Ares foremost thine hoof-clanging horses,\nClose with him, and do not reverence this sider on all sides,\nThis vessel of mischief, this frantic, furious Ares,\nWho was pledg\u2019d, but a few days since, conjointly with Hera\nAnd me against Troytown, to give aid to the forces of Argos,\nAnd now cares not at all, but allies himself to the Trojans.",
+      "Book 6 - Leaves": "Like to the vicissitudes of leaves are man\u2019s generations;\nLeaves thus fare; autumn breezes now strew them on all sides\nNow the forest teems all with burgeons, spring reappearing\nAnd of men races thus arise, and races are ended.",
+      "Book 9 - Glory or long life": "That whereas, should I here to besiege Troytown be abiding,\nMy chances to return are nought, my fame never-ending,\nTherewith, if I rather to the dear land turn, to push homeward,\nMy fame\u2019s magnificence is lost, but life to me henceforth\nShall be lent many years, ere marring death can attain me.",
+      "Book 21 - Moaning about death": "Nay, die thou, comrade. And wherefore make a lamenting?\nLow lies Patroclus: wast thou Patroclus\u2019s equal?\nOr see me, good-at-arms and tall, and sprung from a hero\nAnd a goddess-parent; nathless my death shall attain me,\nAnd Fate\u2019s plenipotence"
+    }
+  },
+  "cordery": {
+    "translator": "J. G. Cordery",
+    "year": 1871,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "links": {
+      "online": "https://archive.org/details/iliadhomer02cordgoog"
+    },
+    "meter": "Blank verse",
+    "description": "J. G. Cordery's 1871 Iliad is in blank verse: unrhymed lines, mostly of ten syllables, with a steady beat. The language is old-fashioned and formal, even by modern poetry's standards. You will meet \"thou,\" \"Yea,\" and \"yestermorn.\" Cordery is willing to add color to Homer. When Achilles tells a defeated enemy that his own death will come too, the time is \"some morn, or noon, or dewy eve.\" The dew is new. In Book 6, Glaucus compares people to leaves, and Homer's generations of men become \"fair lines,\" which suggests noble families. Other moments are quite direct, such as Achilles' choice in Book 9 between lasting fame and long life. Choose this version if you enjoy a stately Victorian style and don't mind slowing down for it.",
+    "quotes": {
+      "Book 1 - Intro": "Sing, Goddess, of Achilles, Peleus\u2019 son\nThe Wrath that rose disastrous, and the cause\nOf woes unnumber\u2019d to Achaia\u2019s host,\nCasting to Hades many a mighty soul\nOf hero ere his time, and many a limb\nPrey to the dogs and all the fowls of heaven!\nYet was the will of Zeus fulfill\u2019d thereby;\nThen first, what time asunder stood in strife\nAchilles from Atrides king of men.",
+      "Book 5 - Athena encourages Diomedes": "Tydides, thou in whom is my delight!\nNor Ares, nor of all the Immortal race\nFear any; loyal to thy side I cleave.\nYea, on this very Ares guide thy steeds.\nStrike a homestroke upon him; reverence not\nA wild insensate Power, create of ill,\nFalse Traitor double-dyed! who yestermorn\nTo mine own self and Here pledged his faith\nTo aid the Argives and assail their foes,\nYet now, of those forgetful, fights for Troy.",
+      "Book 6 - Leaves": "The race of man is ev\u2019n as the race of leaves;\nThe wind sheds some to the ground; but others bud\nFresh on the tree, and multiply at spring;\nSo some fair lines bud fresh, but others die.",
+      "Book 9 - Glory or long life": "If I remain and battle on with Troy,\nHope of return must perish, but my name\nShall live for ever; if I get me hence\nAnd reach mine own dear fatherland again,\nMy name shall perish, but my life be long,\nNor death o\u2019ertake me with an early end.",
+      "Book 21 - Moaning about death": "Die then, my friend; why mak\u2019st thou much ado?\nBetter than thou have died; Patroclus died.\nNay, seest thou me, how glorious and how great,\nBorn of a Goddess, gotten by a King?\nYet ev\u2019n on me shall Death and a violent Fate\nFall, on some morn, or noon, or dewy eve."
+    },
+    "odyssey": true
+  },
+  "barter": {
+    "translator": "W. G. T. Barter",
+    "year": 1854,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "links": {
+      "amazon": "https://www.amazon.com/dp/B0FFZYDYHT",
+      "online": "https://archive.org/details/notesiliad00homerich"
+    },
+    "meter": "Spenserian stanzas",
+    "description": "W. G. T. Barter's 1854 Iliad is in rhymed Spenserian stanzas: eight lines of about ten syllables and a longer ninth. The language is old-fashioned and ornate, with phrases such as \"in sooth\" and \"withal,\" and the word order often bends to reach the rhyme. Barter can stay close to the Greek. In Book 9, Achilles' two fates begin \"Dies my return\" and \"Dies bright renown,\" matching a repeated verb in the original. The stanza also leads to padding. In the Book 6 comparison of men to leaves, one generation of men will \"cease and go,\" where \"and go\" has no separate Greek equivalent and supplies a rhyme. This version suits readers who enjoy Spenser or other older English poetry and don't mind slowing down to untangle a sentence.",
+    "quotes": {
+      "Book 1 - Intro": "The wrath of Peleus\u2019 son Achilles sing,\nO Goddess, wrath destructive, that did on\nTh\u2019 Ach\u00e6ans woes innumerable bring,\nAnd many mighty souls of heroes down\nTo Hades hurl untimely, themselves thrown\nTo dogs a prey and all the birds obscene.\nBut so in sooth the will of Zeus was done,\nSince parted first in strife those chieftains twain,\nDivine Achilles, and Atrides king of men.",
+      "Book 5 - Athena encourages Diomedes": "Dear to my soul, Tydides Diomed,\nBy no means thou this Ares fear at all,\nNor of th\u2019 immortals any other dread,\nAlly to thee so staunch am I withal.\nBut come, with whole-hoof\u2019d coursers, first on Ares fall.\nAnd smite close-hand, nor headlong Ares dread,\nThis raging adventitious pest, that aye\nDoth change. To me and Her\u00e9 late he said\nHe\u2019d Trojans fight, of Argives be th\u2019 ally,\nNow rank\u2019d with Trojans these from mind puts by.",
+      "Book 6 - Leaves": "For as of leaves the race of men is so.\nWind sheds the leaves, and others in their place\nThe budding wood puts forth, in spring-tide grow.\nAnd so men\u2019s race; for this doth spring, that cease and go.",
+      "Book 9 - Glory or long life": "If staying here I combat Ilium \u2019bout,\nDies my return, my glory ne\u2019er will end.\nIf homewards to my country dear I bend,\nDies bright renown, be long my life though will,\nNor death o\u2019ertake me with too speedy end.",
+      "Book 21 - Moaning about death": "So die too thou, my friend, why vain deplore?\nDied e\u2019en Patroclus, who was thee so far before.\nAnd seest not me, who comely am and great,\nOf worthy sire, bare goddess-mother me?\nYet e\u2019en on me will death and mast\u2019ring fate\nAt morning, or at dusk or mid-day be"
+    }
+  },
+  "blackie": {
+    "translator": "John Stuart Blackie",
+    "year": 1866,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "links": {
+      "online": "https://archive.org/details/homerandiliad00blacgoog"
+    },
+    "meter": "Rhymed couplets",
+    "description": "John Stuart Blackie, professor of Greek at Edinburgh, published this verse Iliad in 1866. It runs in rhymed ballad measure: long lines of about fourteen syllables, usually with a pause after the eighth, moving at a brisk, regular beat that is easy to read aloud. The language is old-fashioned and decorated, with words such as \"stour\" (battle), \"coursers\" and \"puissant.\" Blackie translates freely and fills out images to suit his line and rhyme. In Book 6, where Glaucus compares people to leaves, the Greek says the wind scatters leaves on the ground. Blackie writes, \"One crop the blast hath rudely cast upon the frosted lea,\" adding the frost and the rudeness. Choose him if you enjoy Victorian ballads and want Homer with strong rhyme and swing.",
+    "quotes": {
+      "Book 1 - Intro": "The baneful wrath, O goddess, sing, of Peleus\u2019 son, the source\nOf sorrows dire, and countless woes to all the Grecian force;\nThat wrath which many a stout heroic soul from joyful day\nTo gloomy Hades hurled, and left their mangled limbs a prey\nTo dogs and vultures: thus the will of mightiest Jove was done;\nSince first contention keen arose, and sundering strife begun\nBetween Atrides, king of men, and Peleus\u2019 godlike son.",
+      "Book 5 - Athena encourages Diomedes": "O son of Tydeus, dear to me above the common clan\nOf mortals, cast all fear aside for Mars, or any power\nThat rules the battle; I with thee stand in the deadly stour.\nAgainst the war god first direct thy hoofed coursers; fight\nHim hand to hand, and cool withstand his deadly-drifting might;\nMadman, who in mere harm delights, blind strife and random blows:\nFor me to-day he stoutly fights, to-morrow for my foes!\nHere and I both heard him swear the Greeks should capture Troy;\nBut now his words are wind; he sides with Priam\u2019s perjured boy.",
+      "Book 6 - Leaves": "The race of men is like the race of leaves upon the tree:\nOne crop the blast hath rudely cast upon the frosted lea,\nAnother clothes with green the wood, when the soft spring breezes blow;\nEven thus the race of mortal men bloometh, and fadeth so.",
+      "Book 9 - Glory or long life": "Here if on Ilium\u2019s plain I choose to fight the battle gory,\nMy dear-loved fatherland I lose, but gain immortal glory;\nBut if I backward plough the brine to Phthia, whence I came,\nA long and happy life is mine, but with a soundless name.",
+      "Book 21 - Moaning about death": "Therefore die thou! nor vainly whine! by the same lot of war\nPatroclus fell, dear brother mine, who was thy better far.\nAnd look on me! of stature tall, and fair to view, before thee\nI stand; full noble was my sire, a goddess-mother bore me.\nYet me likewise shall puissant Fate and death usurp full soon."
+    }
+  },
+  "brandreth": {
+    "translator": "T. S. Brandreth",
+    "year": 1846,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "links": {
+      "online": "https://archive.org/details/iliadhomer01unkngoog"
+    },
+    "meter": "Blank verse",
+    "description": "T. S. Brandreth's 1846 Iliad is in unrhymed verse, mostly in lines of about ten syllables, and in these passages it matches the Greek line for line. The language is old-fashioned but fairly plain, with forms such as \"dost thou\" and \"erst.\" The gods go by Roman names, so you will meet Jove, Mars and Juno for Zeus, Ares and Hera. Word order often bends to fit the meter, as in \"Alike the races are of leaves and men.\" Brandreth can also be blunt and lively. When Athena attacks Ares for switching sides, one Greek word for his fickleness becomes \"turncoat,\" in the line \"This madly raging turncoat, born to ill.\" Choose this version if you want to stay close to Homer's line structure and don't mind Victorian English.",
+    "quotes": {
+      "Book 1 - Intro": "Achilles\u2019 wrath accurst, O Goddess sing,\nWhich caused ten thousand sorrows to the Greeks,\nAnd many valiant souls of heroes sent\nTo Pluto, and their bodies made a prey\nTo dogs and birds;\u2014but Jove\u2019s will was perform\u2019d\u2014\nFrom that day, when at first contending strove\nAtrides king of men, and Peleus\u2019 son.",
+      "Book 5 - Athena encourages Diomedes": "Brave Diomedes, dearest to my soul,\nNeither this Mars, nor any other God\nFear aught; such aid I will to thee afford.\nBut come, \u2019gainst Mars thy rapid horses drive,\nAnd strike him close, nor furious Mars revere,\nThis madly raging turncoat, born to ill;\nHe me and Juno promised erst to fight\nAgainst the Trojans, and the Greeks defend;\nBut now unmindful he the Trojans aids.",
+      "Book 6 - Leaves": "Alike the races are of leaves and men;\nThe wind the leaves disperses, and the wood\nProduces others in the hour of spring;\nSo flourishes and fades each race of men.",
+      "Book 9 - Glory or long life": "If here, round Troy contending, I remain,\nReturn is lost, but ne\u2019er my fame shall die;\nBut if I to my fathers\u2019 land return,\nMy fame is lost, but life shall long endure,\nNor quickly shall the term of death approach.",
+      "Book 21 - Moaning about death": "But thou too die; why, friend, dost thou lament?\nPatroclus died, and much he thee excell\u2019d.\nSee\u2019st thou not me, so beauteous and so great,\nOf royal sire and heavenly Mother born?\nYet e\u2019en to me strong fate and death will come"
+    }
+  },
+  "sotheby": {
+    "translator": "William Sotheby",
+    "year": 1831,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "links": {
+      "online": "https://archive.org/details/iliadodyssey01home"
+    },
+    "meter": "Rhymed couplets",
+    "odyssey": true,
+    "description": "William Sotheby, an English poet who had earlier translated Virgil's Georgics, published this Iliad in 1831. He writes in rhymed pentameter couplets, with an occasional longer line, such as the one ending \"Thus wrought the will of Jove.\" The language is formal and ornate, with old forms like \"View\u2019st thou\" and Roman names such as Jove and Mars. He translates freely and often expands. In Book 5, Athena calls Ares by a single Greek word meaning that he switches from one side to the other, and Sotheby stretches it into \"changing still / His restless mutability of will.\" He also adds \"this thunderbolt of war!\" Choose this version if you enjoy energetic, old-fashioned rhyme. Readers who want plain English or close fidelity to Homer's wording should look elsewhere.",
+    "quotes": {
+      "Book 1 - Intro": "Sing, Muse! Pelides\u2019 wrath, whence woes on woes\nO\u2019er the Ach\u00e6ans\u2019 gather\u2019d host arose,\nHer chiefs\u2019 brave souls untimely hurl\u2019d from day,\nAnd left their limbs to dogs and birds a prey;\nSince first the king of men, Atrides strove,\nWith Peleus\u2019 godlike son\u2014Thus wrought the will of Jove.",
+      "Book 5 - Athena encourages Diomedes": "Henceforth, this Mars, nor other godhead fear:\nI guard thy course, I guide thy war-career.\nOn, on! and first impel thy swift-wing\u2019d car\nAgainst this Mars, this thunderbolt of war!\nThis pest, this fiery maniac, changing still\nHis restless mutability of will:\nWho now to me and Jove\u2019s high consort swore,\nTroy to assail, and Grecia\u2019s ranks restore;\nYet, of his word regardless, unconceal\u2019d\nStalks in Troy\u2019s van, and turns the Grecian field.",
+      "Book 6 - Leaves": "Men, like the leaves that flourish and decay,\nRace after race, come forth, and die away.\nAutumnal gales here strow with leaves the plain,\nThere Spring\u2019s soft breath new-robes the branch again.\nNot otherwise mankind comes forth, and dies,\nAnd a succeeding race the past supplies.",
+      "Book 9 - Glory or long life": "Told, that, if war my steps at Troy detain,\nI ne\u2019er return, but fame immortal gain:\nTold, that, if home return\u2019d, the voice of fame\nShould ne\u2019er to glory wed Pelides\u2019 name:\nBut lingering days should pass in still repose,\nEre death inglorious life\u2019s long slumber close.",
+      "Book 21 - Moaning about death": "Then\u2014thou too die, my friend\u2014why weep? \u2019tis vain!\nLo! far surpassing thee\u2014Patroclus slain.\nView\u2019st thou not me?\u2014what stature\u2014beauty\u2014mine\u2014\nMy sire\u2014how famed\u2014my mother\u2014how divine!\nYet\u2014mine\u2014harsh fate\u2014yet o\u2019er me death impends"
+    }
+  },
+  "morrice": {
+    "translator": "James Morrice",
+    "year": 1809,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "links": {
+      "online": "https://archive.org/details/homeriliadof00homerich"
+    },
+    "meter": "Blank verse",
+    "description": "James Morrice's 1809 Iliad is in unrhymed verse, mostly in lines of ten syllables with a steady iambic beat. The language is formal and old-fashioned, with words like \"erst\" and \"Seest thou,\" and the gods go by Roman names such as Jove and Mars. The sentences are fairly direct, though. Morrice handles the Greek freely and often tightens it. In Book 6, Homer's wind scattering leaves and forest budding with new ones become simply \"These fall and wither; then, by spring renew\u2019d, / In quick succession rise.\" Elsewhere he adds to the original: when Athena calls Ares fickle in Book 5, Morrice writes \"Inconstant as the wind.\" Choose this version if you enjoy older English verse and want a brisk, dignified reading more than close, line-by-line accuracy.",
+    "quotes": {
+      "Book 1 - Intro": "Sing, Muse, the fatal wrath of Peleus\u2019 son,\nWhich to the Greeks unnumb\u2019red evils brought,\nAnd many heroes to the realms of night\nSent premature; and gave their limbs a prey\nTo dogs and birds: for such the will of Jove,\nWhen fierce contention rose between the chiefs,\nAchilles, and Atrides king of men.",
+      "Book 5 - Athena encourages Diomedes": "O much-lov\u2019d Diomed,\nFear not this Mars, nor any deity,\nShould others tempt the fight, such aid I give:\nDirect on him thy rapid coursers drive,\nAnd aim thy spear, nor reverence the god\nThus blindly raging; author of all ill,\nInconstant as the wind; who promis\u2019d erst\nTo Juno and to me the Greeks to aid,\nAnd now, forgetful, leads the Trojan arms.",
+      "Book 6 - Leaves": "As leaves to leaves succeed, so man to man:\nThese fall and wither; then, by spring renew\u2019d,\nIn quick succession rise: so mortal man\nTo man succeeds, and falls.",
+      "Book 9 - Glory or long life": "Should I still war with Troy, for ever lost\nIs my return, but endless is my fame;\nBut should I to my native land return,\nMy fame is gone, yet length\u2019ned are my days,\nDistant my death.",
+      "Book 21 - Moaning about death": "Die then, my friend: why vainly thus lament?\nPatroclus, braver far than thou, is dead.\nSeest thou not me, in stature and in strength\nPre-eminent? A goddess gave me birth,\nAnd Peleus was my sire: yet after thine\nMy death will also come"
+    }
+  },
+  "wright": {
+    "translator": "Ichabod Charles Wright",
+    "year": 1861,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "links": {
+      "online": "https://archive.org/details/wrighthomer00homerich"
+    },
+    "meter": "Blank verse",
+    "description": "Ichabod Charles Wright, a Victorian who had earlier translated Dante, puts the Iliad into blank verse: unrhymed lines of about ten syllables with a steady beat. The language is formal and old-fashioned, with words such as \"baneful\" and \"forsooth,\" and the gods take Roman names like Jove and Juno. Wright is willing to add color to the Greek. In Book 5, when Athena complains that Ares has sided with the Trojans, the English calls their city \"perjured Troy,\" an accusation of oath-breaking that the Greek line lacks. Elsewhere he can be direct, as in Achilles' words in Book 21: \"Patroclus, nobler far than thou, is dead.\" Choose this version if you like a dignified, regular line and don't mind some Victorian phrasing. Readers who want everyday modern English should look elsewhere.",
+    "quotes": {
+      "Book 1 - Intro": "The wrath of Peleus\u2019 son, O goddess, sing\u2014\nAchilles\u2019 baneful wrath\u2014which to the Greeks\nBrought woes unnumbered, and, to Hades\u2019 depths\nHurrying the souls of many valiant chiefs,\nTheir bodies left a prey to dogs and birds:\u2014\nYet was Jove\u2019s will advancing to its end\u2014\nFrom the first hour when, after fierce debate,\nDiscord arose between the godlike prince\nAchilles, and Atrides, king of men.",
+      "Book 5 - Athena encourages Diomedes": "Tydides Diomed, my soul\u2019s delight!\nQuail not beneath this Mars, or other god,\u2014\nSecure in my protection. Whirl thy steeds\nAgainst him first, and strike him hand to hand;\nNor have respect for this infuriate Mars,\nThis mad, destructive, fickle partisan,\nWho late to me and Juno gave his plight\nOf succour to the Greeks, yet now forsooth\nForgets his word, and sides with perjured Troy.",
+      "Book 6 - Leaves": "The race of man is like the race of leaves;\u2014\nThe summer-leaves are scattered by the wind;\nBut spring returns, and the reviving wood\nBuds forth again: so generations change;\nOne springs to life, another dies away.",
+      "Book 9 - Glory or long life": "If here I stay,\nBeleaguering Troy, I forfeit my return,\nBut win an immortality of fame;\nIf e\u2019er I reach again my native land,\nI forfeit glory, but win length of days,\nAnd long exemption from the stroke of death.",
+      "Book 21 - Moaning about death": "Die thou, my friend: why shouldst thou yield to grief?\nPatroclus, nobler far than thou, is dead.\nLook too on me, so comely, and so grand.\nOf goddess-mother born, and noble sire,\nYet even I to death and fate must yield"
+    }
+  },
+  "lewis": {
+    "translator": "Arthur Gardner Lewis",
+    "year": 1911,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "links": {
+      "online": "https://archive.org/details/iliadhomertrans00lewigoog"
+    },
+    "meter": "Blank verse",
+    "description": "Arthur Gardner Lewis's 1911 Iliad is in blank verse: unrhymed lines of about ten syllables with a steady iambic beat. Sentences often run past the line ending, so it helps to read by punctuation. The language is formal and old-fashioned, with words such as \"thou,\" \"\u2019twas\" and \"changeth,\" and phrases such as \"baleful wrath\" and \"bloomy woodland.\" Lewis will expand on the Greek for weight. In the opening of Book 1, the Greek names the wrath once and calls on a goddess. Lewis writes \"O Muse\" and says \"wrath\" three times, which makes the subject unmistakable and the start more ceremonial. Choose this version if you enjoy Victorian-style verse and want Homer to sound dignified. For quick, conversational reading, pick a modern translation.",
+    "quotes": {
+      "Book 1 - Intro": "Sing thou the Wrath, O Muse! the baleful wrath\nOf Peleus\u2019 son, Achilles; wrath which heaped\nUnnumbered woes upon Achaea\u2019s band.\nAnd hurled to Hades countless mighty souls\nOf heroes, and their bodies gave for spoil\nTo dogs and birds of prey, that the design\nOf Zeus might be fulfilled thus. These things all\nFound origin that day when parted first\nIn jealous bick\u2019ring Agamemnon, lord\nOf warriors, and Achilles the divine.",
+      "Book 5 - Athena encourages Diomedes": "O son of Tydeus, to this heart endeared,\nFear not thou Ares, neither be afraid\nOf any other of th\u2019 undying band;\nSuch aid will I afford thee. Haste now, guide\n\u2019Gainst Ares first thy solid-footed steeds;\nSmite him in close encounter. Tremble not\nBefore this furious Ares, with his rage\nInsensate\u2014this born scourge of humankind,\nThat ever changeth sides. For \u2019twas but late\nHe promised me and Hera, with fair words,\nTo battle \u2019gainst the men of Troy, and lend\nAid to the Argives; yet he now consorts\u2014\nHis former friends forgot\u2014with Ilium\u2019s host.",
+      "Book 6 - Leaves": "Like generations of the leaves\nOur mortal lineage is; one summer\u2019s birth\nIs wind-strown o\u2019er the ground; yet others bud\nWithin the bloomy woodland when appears\nOnce more the spring-tide. So among mankind\nOne generation springs, one fades away.",
+      "Book 9 - Glory or long life": "If I abide here and maintain the strife\nRound Ilium\u2019s city, my return is lost,\nBut deathless fame my portion. If instead\nI seek mine own dear country, my fair fame\nShall die, but I shall gain great length of days,\nNor shall be soon o\u2019ertaken by mine end.",
+      "Book 21 - Moaning about death": "So, friend, perish thou\nWith th\u2019 others; why dost thou make moan? for slain\nIs he, Patroclus, likewise, who surpassed\nThee far. Dost not behold how tall and fair\nAm I too? Nobly am I sired, and sprung\nFrom womb divine\u2014yet death and mighty fate\nAre close upon me likewise."
+    }
+  },
+  "heumann": {
+    "translator": "Michael Heumann",
+    "year": 2021,
+    "tags": [
+      "free",
+      "verse"
+    ],
+    "links": {
+      "online": "https://pressbooks.pub/iliad/",
+      "license (CC BY-NC-SA 4.0)": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "description": "Michael Heumann's 2021 translation is in unrhymed free verse, with lines that mostly run about ten to thirteen syllables and follow no strict meter. The English is modern and plain, and the sentences are easy to follow. He keeps some Homeric formulas, such as \"silver-footed goddess Thetis,\" but he also interprets freely. In Book 1, the Greek refers simply to the will or plan of Zeus, while Heumann writes \"the unfathomable will of Zeus,\" adding a judgment about how far that will can be understood. In Book 5, Athena calls Ares a \"two-faced liar,\" a blunt, current phrase for his switching of sides. This version suits a first-time reader who wants a clear story in verse and can accept some added color in exchange for easy reading.",
+    "quotes": {
+      "Book 1 - Intro": "Goddess, sing the rage of Achilles, son of Peleus,\nwhich brought countless woes to the Achaeans\nand sent the souls of many brave heroes to Hades,\ntheir bodies made into a feast for dogs and crows\nall to carry out the unfathomable will of Zeus.\nBegin from the time when they first quarreled:\nthe warrior king, son of Atreus, and godlike Achilles.",
+      "Book 5 - Athena encourages Diomedes": "Diomedes, son of Tydeus, dear to my heart,\nyou do not need to fear Ares or any other\nimmortal, for I am here to defend you.\nSo drive your single-hoofed horse at furious\nAres, strike him in close combat, and do\nnot fear that baneful, two-faced liar who\nrecently promised Hera and me that he\nwould fight the Trojans and aid the Argives.\nNow he cares nothing for us and aids Troy.",
+      "Book 6 - Leaves": "The generations of men are like those of leaves.\nJust as the wind blows leaves to the ground\nbut the rich forest flourishes anew every spring,\nso one generation of men rises as another\ndies.",
+      "Book 9 - Glory or long life": "My mother, silver-footed goddess Thetis,\ntells me I am fated to die in one of two ways.\nIf I remain to fight around the city of Troy,\nI will not return home but will gain eternal glory;\nbut if I return home to my dear father\u2019s land,\nI will lose eternal fame but will win a long life,\nand death\u2019s end will not come quickly for me.",
+      "Book 21 - Moaning about death": "So you, too, will\ndie, my friend. Why bother crying? Patroclus\ndied, and he was greater than you. Do you not\nsee the kind of man I am, how fair and strong?\nMy father is noble and my mother a goddess,\nyet relentless death looms over me as well."
+    },
+    "meter": "Loose or free verse"
   }
 }

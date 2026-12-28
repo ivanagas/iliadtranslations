@@ -15,7 +15,8 @@ export default function Selector(props) {
   };
 
   const formatPassage = (passage) => {
-    return passage?.split("\n").map((text, i) => i ? [<br key={i}/>, text] : text)
+    // Lines wrap here, so drop the wide gap some verse has mid-line
+    return passage?.replaceAll('\u2003\u2003', ' ').split("\n").map((text, i) => i ? [<br key={i}/>, text] : text)
   }
 
   return (
