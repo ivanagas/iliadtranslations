@@ -69,6 +69,7 @@ export default async function Details(props) {
                 className='underline hover:text-red-900'
               >
                 {book.volume ? `scan of volume ${book.volume}` : 'scan of the book'}
+                {book.edition && ` (${book.edition} edition)`}
               </Link>
             </li>
           ))}

@@ -21,6 +21,7 @@ Add them to `reviews.json`, and they show up on the details pages. Put each tran
 `page_sources.json` says where each passage is printed: the page number, a link that opens the scan at that page, and a screenshot of the page in `page-scans/`. The details pages show the links. The screenshots are kept as proof and aren't shown on the site.
 
 - `books`: scans of the whole book. `volume` is set when there is more than one.
+- `edition`: set when the scan is of a later printing than the translation's `year`.
 - `quotedIn`: set when the page is from another work that quotes the passage, not from the book.
 - Web editions have a `url` with no `page` or `image`.
 
