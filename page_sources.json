@@ -1622,5 +1622,344 @@
         ]
       }
     }
+  },
+  "pope": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadofhomer01home",
+        "volume": 1,
+        "edition": 1759
+      },
+      {
+        "url": "https://archive.org/details/iliadofhomer02home",
+        "volume": 2,
+        "edition": 1759
+      },
+      {
+        "url": "https://archive.org/details/iliadofhomer04home",
+        "volume": 4,
+        "edition": 1759
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 2,
+            "url": "https://archive.org/details/iliadofhomer01home/page/n93/mode/1up",
+            "image": "page-scans/pope/book-1-page-2.webp"
+          },
+          {
+            "page": 3,
+            "url": "https://archive.org/details/iliadofhomer01home/page/n94/mode/1up",
+            "image": "page-scans/pope/book-1-page-3.webp"
+          },
+          {
+            "page": 4,
+            "url": "https://archive.org/details/iliadofhomer01home/page/n95/mode/1up",
+            "image": "page-scans/pope/book-1-page-4.webp"
+          }
+        ],
+        "edition": 1759
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 332,
+            "url": "https://archive.org/details/iliadofhomer01home/page/n423/mode/1up",
+            "image": "page-scans/pope/book-5-page-332.webp"
+          },
+          {
+            "page": 333,
+            "url": "https://archive.org/details/iliadofhomer01home/page/n424/mode/1up",
+            "image": "page-scans/pope/book-5-page-333.webp"
+          }
+        ],
+        "edition": 1759
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 21,
+            "url": "https://archive.org/details/iliadofhomer02home/page/n24/mode/1up",
+            "image": "page-scans/pope/book-6-page-21.webp"
+          },
+          {
+            "page": 22,
+            "url": "https://archive.org/details/iliadofhomer02home/page/n25/mode/1up",
+            "image": "page-scans/pope/book-6-page-22.webp"
+          }
+        ],
+        "volume": 2,
+        "edition": 1759
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 199,
+            "url": "https://archive.org/details/iliadofhomer02home/page/n202/mode/1up",
+            "image": "page-scans/pope/book-9-page-199.webp"
+          },
+          {
+            "page": 200,
+            "url": "https://archive.org/details/iliadofhomer02home/page/n203/mode/1up",
+            "image": "page-scans/pope/book-9-page-200.webp"
+          }
+        ],
+        "volume": 2,
+        "edition": 1759
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 79,
+            "url": "https://archive.org/details/iliadofhomer04home/page/n82/mode/1up",
+            "image": "page-scans/pope/book-21-page-79.webp"
+          },
+          {
+            "page": 80,
+            "url": "https://archive.org/details/iliadofhomer04home/page/n83/mode/1up",
+            "image": "page-scans/pope/book-21-page-80.webp"
+          }
+        ],
+        "volume": 4,
+        "edition": 1759
+      }
+    }
+  },
+  "chapman": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadsofhomerpri01homeuoft",
+        "volume": 1,
+        "edition": 1888
+      },
+      {
+        "url": "https://archive.org/details/iliadsofhomerpri02homeuoft",
+        "volume": 2,
+        "edition": 1888
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/iliadsofhomerpri01homeuoft/page/n104/mode/1up",
+            "image": "page-scans/chapman/book-1-page-1.webp"
+          },
+          {
+            "page": 2,
+            "url": "https://archive.org/details/iliadsofhomerpri01homeuoft/page/n105/mode/1up",
+            "image": "page-scans/chapman/book-1-page-2.webp"
+          }
+        ],
+        "edition": 1888
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 131,
+            "url": "https://archive.org/details/iliadsofhomerpri01homeuoft/page/n234/mode/1up",
+            "image": "page-scans/chapman/book-5-page-131.webp"
+          }
+        ],
+        "edition": 1888
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 139,
+            "url": "https://archive.org/details/iliadsofhomerpri01homeuoft/page/n242/mode/1up",
+            "image": "page-scans/chapman/book-6-page-139.webp"
+          }
+        ],
+        "edition": 1888
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 199,
+            "url": "https://archive.org/details/iliadsofhomerpri01homeuoft/page/n302/mode/1up",
+            "image": "page-scans/chapman/book-9-page-199.webp"
+          }
+        ],
+        "edition": 1888
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 192,
+            "url": "https://archive.org/details/iliadsofhomerpri02homeuoft/page/n199/mode/1up",
+            "image": "page-scans/chapman/book-21-page-192.webp"
+          }
+        ],
+        "volume": 2,
+        "edition": 1888
+      }
+    }
+  },
+  "butler": {
+    "books": [
+      {
+        "url": "https://archive.org/details/cu31924026468417"
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 1,
+            "url": "https://archive.org/details/cu31924026468417/page/n20/mode/1up",
+            "image": "page-scans/butler/book-1-page-1.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 87,
+            "url": "https://archive.org/details/cu31924026468417/page/n106/mode/1up",
+            "image": "page-scans/butler/book-5-page-87.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 93,
+            "url": "https://archive.org/details/cu31924026468417/page/n112/mode/1up",
+            "image": "page-scans/butler/book-6-page-93.webp"
+          },
+          {
+            "page": 94,
+            "url": "https://archive.org/details/cu31924026468417/page/n113/mode/1up",
+            "image": "page-scans/butler/book-6-page-94.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 142,
+            "url": "https://archive.org/details/cu31924026468417/page/n161/mode/1up",
+            "image": "page-scans/butler/book-9-page-142.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 347,
+            "url": "https://archive.org/details/cu31924026468417/page/n366/mode/1up",
+            "image": "page-scans/butler/book-21-page-347.webp"
+          }
+        ]
+      }
+    }
+  },
+  "murray": {
+    "books": [
+      {
+        "url": "https://archive.org/details/iliadmurray01homeuoft",
+        "volume": 1
+      },
+      {
+        "url": "https://archive.org/details/in.ernet.dli.2015.57762",
+        "volume": 2
+      }
+    ],
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "page": 3,
+            "url": "https://archive.org/details/iliadmurray01homeuoft/page/n28/mode/1up",
+            "image": "page-scans/murray/book-1-page-3.webp"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "page": 255,
+            "url": "https://archive.org/details/iliadmurray01homeuoft/page/n280/mode/1up",
+            "image": "page-scans/murray/book-5-page-255.webp"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "page": 273,
+            "url": "https://archive.org/details/iliadmurray01homeuoft/page/n298/mode/1up",
+            "image": "page-scans/murray/book-6-page-273.webp"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "page": 411,
+            "url": "https://archive.org/details/iliadmurray01homeuoft/page/n436/mode/1up",
+            "image": "page-scans/murray/book-9-page-411.webp"
+          },
+          {
+            "page": 413,
+            "url": "https://archive.org/details/iliadmurray01homeuoft/page/n438/mode/1up",
+            "image": "page-scans/murray/book-9-page-413.webp"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "page": 417,
+            "url": "https://archive.org/details/in.ernet.dli.2015.57762/page/n427/mode/1up",
+            "image": "page-scans/murray/book-21-page-417.webp"
+          }
+        ],
+        "volume": 2
+      }
+    }
+  },
+  "johnston": {
+    "passages": {
+      "Book 1 - Intro": {
+        "pages": [
+          {
+            "url": "https://karsta.kapsi.fi/johnston-iliad.html#:~:text=Sing%2C%20Goddess%2C%20sing%20the"
+          }
+        ]
+      },
+      "Book 5 - Athena encourages Diomedes": {
+        "pages": [
+          {
+            "url": "https://karsta.kapsi.fi/johnston-iliad.html#:~:text=Bright%2Deyed%20goddess%20Athena%20answered%20him"
+          }
+        ]
+      },
+      "Book 6 - Leaves": {
+        "pages": [
+          {
+            "url": "https://karsta.kapsi.fi/johnston-iliad.html#:~:text=Generations%20of%20men%20are"
+          }
+        ]
+      },
+      "Book 9 - Glory or long life": {
+        "pages": [
+          {
+            "url": "https://karsta.kapsi.fi/johnston-iliad.html#:~:text=My%20goddess%20mother%2C%20silver%2Dfooted"
+          }
+        ]
+      },
+      "Book 21 - Moaning about death": {
+        "pages": [
+          {
+            "url": "https://karsta.kapsi.fi/johnston-iliad.html#:~:text=So%20now%2C%20my%20friend"
+          }
+        ]
+      }
+    }
   }
 }

@@ -63,7 +63,9 @@ function PageLinks({ source }) {
 
   return (
     <p className='mt-3 text-sm text-gray-600'>
-      {source.quotedIn ? `Quoted in ${source.quotedIn}, ` : 'See it in the book: '}
+      {source.quotedIn
+        ? `Quoted in ${source.quotedIn}, `
+        : `See it in the ${source.edition ? `${source.edition} edition` : 'book'}: `}
       {source.volume && `volume ${source.volume}, `}
       {source.pages.map((page, i) => (
         <React.Fragment key={page.url}>
