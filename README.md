@@ -68,6 +68,8 @@ Both scripts take the same options:
 
 - `--redo fagles pope` rewrites the text for those translators, for example after fixing a passage.
 - `--redo-all` rewrites everything.
+- `--batch` costs half as much, but results can take up to 24 hours. If it stops while waiting, run the same command again to pick up the same batch.
+- `--effort low` makes the model think less, which is cheaper. The default is `medium`.
 - `--model claude-haiku-5-5` uses a different model for one run. The default model is set in `generation.py`. For a model on [OpenRouter](https://openrouter.ai/models), add `OPENROUTER_API_KEY` to `.env` and use its full name, such as `--model qwen/qwen4-max`.
 
 The Greek passages used as context for both scripts live in `passages.json`.

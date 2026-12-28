@@ -19,6 +19,7 @@ from generation import add_arguments, check_keys, load_json, run, save_json
 INPUT_FILE = "translators.json"
 PASSAGES_FILE = "passages.json"
 OUTPUT_FILE = "translators.staging.json"
+BATCH_FILE = "translators.batch.json"
 
 SYSTEM_PROMPT = (
     "You are a comparative-literature reviewer helping a general reader choose "
@@ -129,7 +130,7 @@ def main():
         output[key]["description"] = text
         save_json(OUTPUT_FILE, output)
 
-    failed = run(prompts, SYSTEM_PROMPT, args.model, save)
+    failed = run(prompts, SYSTEM_PROMPT, args, save, BATCH_FILE)
     print(f"Done. Review {OUTPUT_FILE} and move it over {INPUT_FILE} when satisfied.")
     if failed:
         sys.exit(1)
