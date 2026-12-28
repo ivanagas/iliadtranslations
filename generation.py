@@ -2,6 +2,7 @@
 # model settings, the API call, and running many calls at once.
 
 import json
+import os
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
@@ -50,7 +51,12 @@ def add_arguments(parser):
         "--redo-all", action="store_true", help="regenerate everything"
     )
     parser.add_argument("--limit", type=int, help="generate at most this many")
-    parser.add_argument("--model", default=MODEL, help=f"default: {MODEL}")
+    parser.add_argument(
+        "--model",
+        default=MODEL,
+        help=f"a Claude model, or an OpenRouter one such as qwen/qwen4-max "
+        f"(default: {MODEL})",
+    )
     parser.add_argument(
         "--dry-run",
         action="store_true",
@@ -72,6 +78,29 @@ def check_keys(keys, translators):
     unknown = [key for key in keys if key not in translators]
     if unknown:
         sys.exit(f"Not in translators.json: {', '.join(unknown)}")
+
+
+def make_client(model):
+    """OpenRouter names look like "maker/model". Everything else is Claude."""
+    load_dotenv()
+    if "/" not in model:
+        return anthropic.Anthropic(max_retries=5)
+    key = os.getenv("OPENROUTER_API_KEY")
+    if not key:
+        sys.exit("Add OPENROUTER_API_KEY to .env to use an OpenRouter model.")
+    return anthropic.Anthropic(
+        base_url="https://openrouter.ai/api", auth_token=key, max_retries=5
+    )
+
+
+def get_cost(model, usage):
+    """The cost in USD, or None if it isn't known."""
+    if model in PRICES:
+        input_price, output_price = PRICES[model]
+        tokens = usage.input_tokens * input_price + usage.output_tokens * output_price
+        return tokens / 1e6
+    # OpenRouter reports the cost of each request.
+    return getattr(usage, "cost", None)
 
 
 def generate_text(client, model, system, prompt):
@@ -96,8 +125,7 @@ def run(prompts, system, model, save):
 
     Returns the keys that failed.
     """
-    load_dotenv()
-    client = anthropic.Anthropic(max_retries=5)
+    client = make_client(model)
 
     def generate(item):
         key, prompt = item
@@ -109,6 +137,7 @@ def run(prompts, system, model, save):
 
     failed = []
     input_tokens = output_tokens = 0
+    costs = []
     with ThreadPoolExecutor(WORKERS) as pool:
         results = pool.map(generate, prompts.items())
         for index, (key, text, usage, error) in enumerate(results, start=1):
@@ -119,13 +148,12 @@ def run(prompts, system, model, save):
             save(key, text)
             input_tokens += usage.input_tokens
             output_tokens += usage.output_tokens
+            costs.append(get_cost(model, usage))
             print(f"[{index}/{len(prompts)}] {key}")
 
     summary = f"{input_tokens:,} input and {output_tokens:,} output tokens"
-    if model in PRICES:
-        input_price, output_price = PRICES[model]
-        cost = (input_tokens * input_price + output_tokens * output_price) / 1e6
-        summary += f", about ${cost:.2f}"
+    if costs and None not in costs:
+        summary += f", about ${sum(costs):.4f}"
     print(f"Used {summary}.")
     if failed:
         print(f"{len(failed)} failed and were not saved: {', '.join(failed)}")
