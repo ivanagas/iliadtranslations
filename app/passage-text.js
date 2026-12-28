@@ -7,7 +7,7 @@ const LETTER_WIDTHS = [
   [/[ iljI.,;:'’‘!|]/, 0.26],
   [/[frt()"“”-]/, 0.39],
   [/[mwMW]/, 0.88],
-  [/—/, 1],
+  [/[—\u2003]/, 1],
   [/[A-Z]/, 0.66],
 ]
 const OTHER_LETTER_WIDTH = 0.57
