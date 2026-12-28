@@ -90,11 +90,49 @@ export function countFilters(filters) {
   return GROUPS.reduce((total, group) => total + filters[group.key].length, 0)
 }
 
+// The gray panel that holds the controls, so it's clear where they end and the
+// translations begin. Sorting sits under its own line, apart from the filters.
+export function ControlPanel({ children, sort, onSortChange }) {
+  return (
+    <div className='bg-gray-100 border-2 border-gray-300 rounded-md p-4 text-base'>
+      {children}
+      <label className='flex items-center border-t-2 border-gray-300 mt-4 pt-4'>
+        <span className='mr-3 sm:mr-0 sm:w-24 sm:shrink-0'>Sort by</span>
+        <select
+          value={sort}
+          onChange={(e) => onSortChange(e.target.value)}
+          className='border-2 border-gray-300 bg-white hover:bg-gray-200 rounded-md px-2 py-1'
+        >
+          {Object.entries(SORTS).map(([key, { label }]) => (
+            <option key={key} value={key}>{label}</option>
+          ))}
+        </select>
+      </label>
+    </div>
+  )
+}
+
+// How many translations the controls leave, shown right under them
+export function ResultCount({ visible, total, filters, onClear }) {
+  return (
+    <div className='flex flex-wrap gap-x-4 my-5 text-base text-gray-600'>
+      <span aria-live='polite'>
+        {visible === total ? `All ${total} translations` : `${visible} of ${total} translations`}
+      </span>
+      {countFilters(filters) > 0 && (
+        <button type='button' onClick={onClear} className='underline hover:text-red-900'>
+          Clear filters
+        </button>
+      )}
+    </div>
+  )
+}
+
 export function FilterButtons({ translations, filters, onChange }) {
   return (
     <div>
       {GROUPS.map((group) => (
-        <div key={group.key} role='group' aria-label={group.label} className='mb-3 sm:flex sm:items-baseline'>
+        <div key={group.key} role='group' aria-label={group.label} className='mb-3 last:mb-0 sm:flex sm:items-baseline'>
           <div className='text-base mb-1 sm:w-24 sm:shrink-0'>{group.label}</div>
           <div className='flex flex-wrap gap-2'>
             {getOptions(group, translations).map((option) => {
@@ -107,7 +145,7 @@ export function FilterButtons({ translations, filters, onChange }) {
                   aria-pressed={isSelected}
                   disabled={count === 0 && !isSelected}
                   onClick={() => onChange(toggle(group, filters, option))}
-                  className={`text-base border-2 rounded-md px-3 py-1 disabled:opacity-40 ${isSelected ? 'border-red-900 bg-gray-100' : 'border-gray-300 enabled:hover:bg-gray-100'}`}
+                  className={`text-base border-2 rounded-md px-3 py-1 disabled:opacity-40 ${isSelected ? 'border-red-900 bg-red-900 text-white' : 'border-gray-300 bg-white enabled:hover:bg-gray-200'}`}
                 >
                   {option} ({count})
                 </button>
@@ -121,9 +159,9 @@ export function FilterButtons({ translations, filters, onChange }) {
 }
 
 // The same filters behind a button, for places with less room
-export function CollapsibleFilters({ translations, filters, onChange, children }) {
+export function CollapsibleFilters({ children, ...props }) {
   const [isOpen, setIsOpen] = useState(false)
-  const count = countFilters(filters)
+  const count = countFilters(props.filters)
 
   return (
     <div className='text-base'>
@@ -132,20 +170,15 @@ export function CollapsibleFilters({ translations, filters, onChange, children }
           type='button'
           aria-expanded={isOpen}
           onClick={() => setIsOpen(!isOpen)}
-          className={`border-2 rounded-md px-3 py-1 ${count ? 'border-red-900' : 'border-gray-300'} hover:bg-gray-100`}
+          className={`border-2 rounded-md px-3 py-1 bg-white hover:bg-gray-200 ${count ? 'border-red-900' : 'border-gray-300'}`}
         >
           Filters{count > 0 && ` (${count})`} <span aria-hidden='true'>{isOpen ? '▴' : '▾'}</span>
         </button>
         {children}
-        {count > 0 && (
-          <button type='button' onClick={() => onChange(NO_FILTERS)} className='underline hover:text-red-900'>
-            Clear filters
-          </button>
-        )}
       </div>
       {isOpen && (
         <div className='mt-3'>
-          <FilterButtons translations={translations} filters={filters} onChange={onChange} />
+          <FilterButtons {...props} />
         </div>
       )}
     </div>
