@@ -14,7 +14,17 @@ export default function Selector(props) {
   };
 
   const formatPassage = (passage) => {
-    return passage?.split("\n").map((text, i) => i ? [<br key={i}/>, text] : text)
+    return passage?.split("\n").map((text, i) => {
+      // Some verse has a wide gap mid-line. Only show it where the line fits.
+      const [start, end] = text.split('\u2003\u2003')
+      return (
+        <React.Fragment key={i}>
+          {i > 0 && <br/>}
+          {start}
+          {end && <> <span className='hidden md:inline'>{'\u2003'}</span>{end}</>}
+        </React.Fragment>
+      )
+    })
   }
 
   return (
@@ -31,6 +41,8 @@ export default function Selector(props) {
         ))}
       </div>
       <p className='my-2 leading-relaxed'>{formatPassage(translator.quotes[selectedPassage])}</p>
+      {/* Explains the gap, so it goes wherever the gap does */}
+      {translator.passageNote && <p className='hidden md:block mb-3 text-sm text-gray-600'>{translator.passageNote}</p>}
     </div>
   )
 }

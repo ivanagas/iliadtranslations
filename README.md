@@ -42,6 +42,7 @@ ANTHROPIC_API_KEY=sk-ant-...
    - `tags`: `verse` and/or `prose`, plus `free` if it can be read online
    - `meter`: for verse only. Use `Blank verse`, `Hexameter`, `Rhymed couplets` (including fourteeners), or `Loose or free verse`. A new value becomes its own filter.
    - `odyssey`: `true` if the translator also published an Odyssey
+   - `passageNote`: optional. Explains the wide mid-line gap in a translation's verse, and shows under its passages. Type the gap as two em spaces (`\u2003\u2003`).
 6. Add the five passages by searching the translation for:
    - Book 1, intro (lines 1-14)
    - Book 5, Athena to Diomedes about Tydeus (line ~800)
