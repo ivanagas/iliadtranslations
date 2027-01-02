@@ -43,7 +43,7 @@ export default async function Comparisons(props) {
             </Link>
           </li>
         </ul>
-        <Link className='underline hover:text-red-900' href="/">Go Home</Link> - <Link className='underline hover:text-red-900' href="/compare">All Comparions</Link>
+        <Link className='underline hover:text-red-900' href="/">Go Home</Link> - <Link className='underline hover:text-red-900' href="/compare">All Comparisons</Link>
       </div>
     </div>
   )
@@ -70,6 +70,9 @@ async function getData(slug) {
     'comparison': comparison
   }
 }
+
+// Every page is built ahead of time, so any other address is a 404 rather than a server error.
+export const dynamicParams = false
 
 export async function generateStaticParams() {
   const data = fs.readFileSync('comparisons.json');
