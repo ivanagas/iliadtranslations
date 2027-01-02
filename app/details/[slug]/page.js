@@ -161,6 +161,9 @@ async function getComparisons(slug) {
   return filteredComparisons
 }
 
+// Every page is built ahead of time, so any other address is a 404 rather than a server error.
+export const dynamicParams = false
+
 export async function generateStaticParams() {
   const data = fs.readFileSync('translators.json');
   const jsonData = JSON.parse(data);
